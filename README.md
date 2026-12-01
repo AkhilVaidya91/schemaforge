@@ -93,7 +93,53 @@ sequenceDiagram
 
 ## Results
 
-RESULTS_PLACEHOLDER
+Measured on a laptop CPU only (AMD Ryzen 5 5500U, 6 torch threads, fp32 weights, greedy decoding,
+Windows 11). The full report, with every table and plot, is in [`results/pc.md`](results/pc.md).
+
+**Constrained decoding always produces schema-valid JSON.** Unconstrained decoding with the same prompt
+often doesn't:
+
+| Dataset | Unconstrained: parses / schema-valid | Constrained: parses / schema-valid |
+|---|---|---|
+| 30 hand-labelled documents (`examples/`) | 93% / 73% | **100% / 100%** |
+| 10 paraloq extraction rows | 30% / 10% | **100% / 100%** |
+| 24 JSONSchemaBench schemas | 92% / 63% | **100% / 100%** |
+
+![compliance](results/plots/pc/compliance.png)
+
+**Field-wise extraction is the most accurate strategy for this 0.8B model** (field-level micro F1, 30 documents):
+
+| Strategy | F1 | Precision / recall | Grounded in source | p50 latency |
+|---|---|---|---|---|
+| Field-wise, constrained | **0.80** | 0.82 / 0.79 | 95% | 35.5 s |
+| Single pass, constrained | 0.67 | 0.56 / 0.84 | 90% | 31.3 s |
+| Single pass, unconstrained | 0.81* | – | 92% | 35.6 s |
+
+\*F1 counts only the 93% of outputs that parse; 20% of all outputs parse but break the schema.
+
+* Field-wise benefits most from the prompt library. F1 is 0.41 with field paths only, 0.72 with
+  type hints, and 0.82 with one example per field. Single-pass behaves differently: its best F1
+  (0.79) comes with no cards, because the extra guide text makes it fill optional fields that the
+  document doesn't have (precision drops).
+* The decoder supports **85.8%** of the 2,671 JSONSchemaBench schemas it was checked against. The
+  rest use `patternProperties`, recursion or ambiguous unions.
+
+**Speed.** Prefill is about 100 tok/s. Decoding is about 5.5 tok/s (about 200 ms per step,
+bandwidth-bound on 2.9 GB of fp32 weights). Our loop beats HF `generate()` on the same documents
+(37.4 vs 45.4 s/doc, unconstrained). With each optimization turned off in turn (field-wise, same run):
+
+| Turned off | Slowdown |
+|---|---|
+| Document snapshot reuse | 1.44× |
+| Jump-forward | 1.36× (and F1 0.87 → 0.58) |
+| Sparse output layer | 1.04× |
+| Everything | 2.05× |
+
+Token healing (re-opening a forced `[`/`{` so the model can write `["`) raises single-pass F1 from
+0.79 to 0.87 on the ablation set. int8 dynamic quantization keeps the speed roughly the same on
+this CPU and is mixed on accuracy (field-wise 0.82 → 0.62, single 0.58 → 0.83), so fp32 stays the
+default. Timings on this laptop vary by up to about 20% between runs, so compare speeds within
+one run. The unconstrained and HF baseline rows come from an earlier run of the same suite.
 
 ## Documentation
 

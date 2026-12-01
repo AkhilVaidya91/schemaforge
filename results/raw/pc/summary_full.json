@@ -1,0 +1,5868 @@
+{
+ "meta": {
+  "device": "pc",
+  "suite": "full",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "torch": "2.11.0+cpu",
+  "threads": 6,
+  "started": "2026-12-01 02:38:39",
+  "transformers": "5.24.1"
+ },
+ "runs": {
+  "ex_single": {
+   "config": {
+    "name": "ex_single",
+    "group": "main",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 30,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8666666666666667,
+    "errors": 0,
+    "grounding_rate": 0.8953178655802965,
+    "fields": {
+     "overall": {
+      "precision": 0.5588723051409619,
+      "recall": 0.8425,
+      "f1": 0.6719840478564307,
+      "tp": 337,
+      "fp": 266,
+      "fn": 63
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 4,
+       "fp": 2,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.7586206896551724,
+       "recall": 0.8461538461538461,
+       "f1": 0.8,
+       "tp": 22,
+       "fp": 7,
+       "fn": 4
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.9230769230769231,
+       "f1": 0.8571428571428571,
+       "tp": 24,
+       "fp": 6,
+       "fn": 2
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.7647058823529411,
+       "recall": 1.0,
+       "f1": 0.8666666666666666,
+       "tp": 13,
+       "fp": 4,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 0.9666666666666667,
+       "recall": 0.9666666666666667,
+       "f1": 0.9666666666666667,
+       "tp": 29,
+       "fp": 1,
+       "fn": 1
+      },
+      "id-code": {
+       "precision": 0.6470588235294118,
+       "recall": 0.6875,
+       "f1": 0.6666666666666667,
+       "tp": 11,
+       "fp": 6,
+       "fn": 5
+      },
+      "integer": {
+       "precision": 0.9166666666666666,
+       "recall": 0.9166666666666666,
+       "f1": 0.9166666666666666,
+       "tp": 11,
+       "fp": 1,
+       "fn": 1
+      },
+      "integer-count": {
+       "precision": 0.7631578947368421,
+       "recall": 0.90625,
+       "f1": 0.8285714285714286,
+       "tp": 29,
+       "fp": 9,
+       "fn": 3
+      },
+      "money": {
+       "precision": 0.7435897435897436,
+       "recall": 0.725,
+       "f1": 0.7341772151898733,
+       "tp": 29,
+       "fp": 10,
+       "fn": 11
+      },
+      "number": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 9,
+       "fp": 3,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 6,
+       "fp": 0,
+       "fn": 12
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 6,
+       "fp": 6,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.7659574468085106,
+       "recall": 0.8181818181818182,
+       "f1": 0.7912087912087913,
+       "tp": 72,
+       "fp": 22,
+       "fn": 16
+      },
+      "string-list": {
+       "precision": 0.22413793103448276,
+       "recall": 0.8666666666666667,
+       "f1": 0.35616438356164387,
+       "tp": 52,
+       "fp": 180,
+       "fn": 8
+      },
+      "uri": {
+       "precision": 0.5294117647058824,
+       "recall": 1.0,
+       "f1": 0.6923076923076924,
+       "tp": 9,
+       "fp": 8,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 30,
+     "latency_p50_s": 31.25590494996868,
+     "latency_p95_s": 43.491535744984866,
+     "latency_mean_s": 37.76569323999574,
+     "ttft_p50_s": 1.6738284500024747,
+     "prefill_tok_s": 97.59277871782864,
+     "decode_tok_s": 5.296945326754293,
+     "decode_step_ms": 206.7689477656263,
+     "prefill_tokens_mean": 269.4,
+     "prefix_hit_tokens_mean": 659.5,
+     "out_tokens_mean": 154.46666666666667,
+     "forward_passes_mean": 137.46666666666667,
+     "decode_forwards_mean": 121.56666666666666,
+     "forced_share": 0.2084592145015106,
+     "mask_ms_per_token": 2.2082348692361897,
+     "head_ms_per_step": 45.228107006658114,
+     "argmax_first_hit_rate": 0.9959736456808199,
+     "mask_cache_hit_rate": 0.06134133042529989,
+     "sparse_step_share": 0.25517993456924754,
+     "budget_cutoffs": 1,
+     "snapshot_copies_mean": 0.8333333333333334,
+     "snapshot_ms_per_copy": 14.092123999726027,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 57.0234375,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "ex_fieldwise": {
+   "config": {
+    "name": "ex_fieldwise",
+    "group": "main",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 30,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.9507010582010583,
+    "fields": {
+     "overall": {
+      "precision": 0.8177083333333334,
+      "recall": 0.785,
+      "f1": 0.8010204081632654,
+      "tp": 314,
+      "fp": 70,
+      "fn": 86
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.75,
+       "recall": 0.75,
+       "f1": 0.75,
+       "tp": 3,
+       "fp": 1,
+       "fn": 1
+      },
+      "boolean": {
+       "precision": 0.7666666666666667,
+       "recall": 0.8846153846153846,
+       "f1": 0.8214285714285715,
+       "tp": 23,
+       "fp": 7,
+       "fn": 3
+      },
+      "date": {
+       "precision": 0.7916666666666666,
+       "recall": 0.7307692307692307,
+       "f1": 0.76,
+       "tp": 19,
+       "fp": 5,
+       "fn": 7
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.4,
+       "recall": 0.15384615384615385,
+       "f1": 0.2222222222222222,
+       "tp": 2,
+       "fp": 3,
+       "fn": 11
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 30,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.7058823529411765,
+       "recall": 0.75,
+       "f1": 0.7272727272727272,
+       "tp": 12,
+       "fp": 5,
+       "fn": 4
+      },
+      "integer": {
+       "precision": 0.7272727272727273,
+       "recall": 0.6666666666666666,
+       "f1": 0.6956521739130435,
+       "tp": 8,
+       "fp": 3,
+       "fn": 4
+      },
+      "integer-count": {
+       "precision": 0.9259259259259259,
+       "recall": 0.78125,
+       "f1": 0.847457627118644,
+       "tp": 25,
+       "fp": 2,
+       "fn": 7
+      },
+      "money": {
+       "precision": 0.8536585365853658,
+       "recall": 0.875,
+       "f1": 0.8641975308641976,
+       "tp": 35,
+       "fp": 6,
+       "fn": 5
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 0.4,
+       "f1": 0.5714285714285715,
+       "tp": 2,
+       "fp": 0,
+       "fn": 3
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.2857142857142857,
+       "recall": 0.2222222222222222,
+       "f1": 0.25,
+       "tp": 2,
+       "fp": 5,
+       "fn": 7
+      },
+      "person-name": {
+       "precision": 0.7647058823529411,
+       "recall": 0.7222222222222222,
+       "f1": 0.7428571428571428,
+       "tp": 13,
+       "fp": 4,
+       "fn": 5
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 2,
+       "fp": 2,
+       "fn": 4
+      },
+      "string": {
+       "precision": 0.7159090909090909,
+       "recall": 0.7159090909090909,
+       "f1": 0.715909090909091,
+       "tp": 63,
+       "fp": 25,
+       "fn": 25
+      },
+      "string-list": {
+       "precision": 0.967741935483871,
+       "recall": 1.0,
+       "f1": 0.9836065573770492,
+       "tp": 60,
+       "fp": 2,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 9,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 30,
+     "latency_p50_s": 35.53131089999806,
+     "latency_p95_s": 49.32753862498212,
+     "latency_mean_s": 37.33763339332654,
+     "ttft_p50_s": 2.5654670000076294,
+     "prefill_tok_s": 73.01469049601596,
+     "decode_tok_s": 5.54925124266113,
+     "decode_step_ms": 206.81850203956185,
+     "prefill_tokens_mean": 1165.3,
+     "prefix_hit_tokens_mean": 52.2,
+     "out_tokens_mean": 94.2,
+     "forward_passes_mean": 82.43333333333334,
+     "decode_forwards_mean": 75.16666666666667,
+     "forced_share": 0.10721868365180467,
+     "mask_ms_per_token": 2.0982779616597425,
+     "head_ms_per_step": 46.499820657901296,
+     "argmax_first_hit_rate": 0.9994858611825193,
+     "mask_cache_hit_rate": 0.057640232108317216,
+     "sparse_step_share": 0.24758220502901354,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.966666666666667,
+     "snapshot_ms_per_copy": 11.671594508561286,
+     "snapshot_mb": 24.9140625,
+     "cache_mb_max": 29.765625,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "ex_single_free": {
+   "config": {
+    "name": "ex_single_free",
+    "group": "decoding",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": false,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 30,
+    "parse_rate": 0.9333333333333333,
+    "compliance_rate": 0.7333333333333333,
+    "full_valid_rate": 0.6333333333333333,
+    "errors": 0,
+    "grounding_rate": 0.9230841579055864,
+    "fields": {
+     "overall": {
+      "precision": 0.7985436893203883,
+      "recall": 0.8225,
+      "f1": 0.810344827586207,
+      "tp": 329,
+      "fp": 83,
+      "fn": 71
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 4,
+       "fp": 2,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.6785714285714286,
+       "recall": 0.7307692307692307,
+       "f1": 0.7037037037037038,
+       "tp": 19,
+       "fp": 9,
+       "fn": 7
+      },
+      "date": {
+       "precision": 0.7142857142857143,
+       "recall": 0.7692307692307693,
+       "f1": 0.7407407407407408,
+       "tp": 20,
+       "fp": 8,
+       "fn": 6
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.75,
+       "recall": 0.9230769230769231,
+       "f1": 0.8275862068965517,
+       "tp": 12,
+       "fp": 4,
+       "fn": 1
+      },
+      "enum": {
+       "precision": 0.9655172413793104,
+       "recall": 0.9333333333333333,
+       "f1": 0.9491525423728815,
+       "tp": 28,
+       "fp": 1,
+       "fn": 2
+      },
+      "id-code": {
+       "precision": 0.6875,
+       "recall": 0.6875,
+       "f1": 0.6875,
+       "tp": 11,
+       "fp": 5,
+       "fn": 5
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 0.9166666666666666,
+       "f1": 0.9565217391304348,
+       "tp": 11,
+       "fp": 0,
+       "fn": 1
+      },
+      "integer-count": {
+       "precision": 0.7941176470588235,
+       "recall": 0.84375,
+       "f1": 0.8181818181818182,
+       "tp": 27,
+       "fp": 7,
+       "fn": 5
+      },
+      "money": {
+       "precision": 0.8717948717948718,
+       "recall": 0.85,
+       "f1": 0.8607594936708861,
+       "tp": 34,
+       "fp": 5,
+       "fn": 6
+      },
+      "number": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.7272727272727273,
+       "recall": 0.8888888888888888,
+       "f1": 0.7999999999999999,
+       "tp": 8,
+       "fp": 3,
+       "fn": 1
+      },
+      "person-name": {
+       "precision": 0.6470588235294118,
+       "recall": 0.6111111111111112,
+       "f1": 0.6285714285714287,
+       "tp": 11,
+       "fp": 6,
+       "fn": 7
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 6,
+       "fp": 6,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.7951807228915663,
+       "recall": 0.75,
+       "f1": 0.7719298245614035,
+       "tp": 66,
+       "fp": 17,
+       "fn": 22
+      },
+      "string-list": {
+       "precision": 0.9811320754716981,
+       "recall": 0.8666666666666667,
+       "f1": 0.9203539823008849,
+       "tp": 52,
+       "fp": 1,
+       "fn": 8
+      },
+      "uri": {
+       "precision": 0.5294117647058824,
+       "recall": 1.0,
+       "f1": 0.6923076923076924,
+       "tp": 9,
+       "fp": 8,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 30,
+     "latency_p50_s": 35.63994734996231,
+     "latency_p95_s": 47.29510208501304,
+     "latency_mean_s": 35.39677013666175,
+     "ttft_p50_s": 1.3720359499857295,
+     "prefill_tok_s": 116.83796531045338,
+     "decode_tok_s": 5.333295197907216,
+     "decode_step_ms": 187.50134070816105,
+     "prefill_tokens_mean": 269.4,
+     "prefix_hit_tokens_mean": 659.5,
+     "out_tokens_mean": 133.63333333333333,
+     "forward_passes_mean": 134.63333333333333,
+     "decode_forwards_mean": 133.63333333333333,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 0.0,
+     "head_ms_per_step": 59.511879202414015,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.8333333333333334,
+     "snapshot_ms_per_copy": 13.095928002148867,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 50.1796875,
+     "peak_rss_mb": 3876.9453125
+    }
+   }
+  },
+  "ex_hf_generate": {
+   "config": {
+    "name": "ex_hf_generate",
+    "group": "decoding",
+    "dataset": "examples",
+    "strategy": "hf",
+    "constrained": false,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 0.8,
+    "full_valid_rate": 0.7,
+    "errors": 0,
+    "grounding_rate": 0.9434090909090909,
+    "fields": {
+     "overall": {
+      "precision": 0.8389261744966443,
+      "recall": 0.8992805755395683,
+      "f1": 0.8680555555555555,
+      "tp": 125,
+      "fp": 24,
+      "fn": 14
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.9,
+       "recall": 0.9,
+       "f1": 0.9,
+       "tp": 9,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.8181818181818182,
+       "f1": 0.7826086956521738,
+       "tp": 9,
+       "fp": 3,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.7857142857142857,
+       "recall": 0.9166666666666666,
+       "f1": 0.8461538461538461,
+       "tp": 11,
+       "fp": 3,
+       "fn": 1
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 4,
+       "fp": 2,
+       "fn": 2
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.8620689655172413,
+       "recall": 0.8064516129032258,
+       "f1": 0.8333333333333334,
+       "tp": 25,
+       "fp": 4,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 22,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 46.461124699999345,
+     "latency_p95_s": 56.295963780014425,
+     "latency_mean_s": 45.3823605499987,
+     "ttft_p50_s": null,
+     "prefill_tok_s": null,
+     "decode_tok_s": null,
+     "decode_step_ms": null,
+     "prefill_tokens_mean": 939.4,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 134.8,
+     "forward_passes_mean": 0.0,
+     "decode_forwards_mean": 0.0,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 0.0,
+     "head_ms_per_step": null,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": null,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 0.0,
+     "peak_rss_mb": 0
+    }
+   }
+  },
+  "pl_fieldwise_none": {
+   "config": {
+    "name": "pl_fieldwise_none",
+    "group": "prompt",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "none",
+    "k": 0,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.5333333333333333,
+    "errors": 0,
+    "grounding_rate": 0.6472751322751321,
+    "fields": {
+     "overall": {
+      "precision": 0.4088669950738916,
+      "recall": 0.4088669950738916,
+      "f1": 0.4088669950738916,
+      "tp": 83,
+      "fp": 120,
+      "fn": 120
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "boolean": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 13
+      },
+      "date": {
+       "precision": 0.14285714285714285,
+       "recall": 0.14285714285714285,
+       "f1": 0.14285714285714285,
+       "tp": 2,
+       "fp": 12,
+       "fn": 12
+      },
+      "date-time": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 3,
+       "fn": 3
+      },
+      "email": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 1,
+       "fn": 6
+      },
+      "enum": {
+       "precision": 0.9333333333333333,
+       "recall": 0.9333333333333333,
+       "f1": 0.9333333333333333,
+       "tp": 14,
+       "fp": 1,
+       "fn": 1
+      },
+      "id-code": {
+       "precision": 0.375,
+       "recall": 0.375,
+       "f1": 0.375,
+       "tp": 3,
+       "fp": 5,
+       "fn": 5
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.18181818181818182,
+       "recall": 0.23529411764705882,
+       "f1": 0.20512820512820512,
+       "tp": 4,
+       "fp": 18,
+       "fn": 13
+      },
+      "money": {
+       "precision": 0.3870967741935484,
+       "recall": 0.6,
+       "f1": 0.47058823529411764,
+       "tp": 12,
+       "fp": 19,
+       "fn": 8
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 3,
+       "fn": 5
+      },
+      "person-name": {
+       "precision": 0.42857142857142855,
+       "recall": 0.3333333333333333,
+       "f1": 0.375,
+       "tp": 3,
+       "fp": 4,
+       "fn": 6
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 0.25,
+       "f1": 0.3333333333333333,
+       "tp": 1,
+       "fp": 1,
+       "fn": 3
+      },
+      "string": {
+       "precision": 0.2222222222222222,
+       "recall": 0.27906976744186046,
+       "f1": 0.24742268041237117,
+       "tp": 12,
+       "fp": 42,
+       "fn": 31
+      },
+      "string-list": {
+       "precision": 0.7407407407407407,
+       "recall": 0.6451612903225806,
+       "f1": 0.689655172413793,
+       "tp": 20,
+       "fp": 7,
+       "fn": 11
+      },
+      "uri": {
+       "precision": 0.6,
+       "recall": 0.75,
+       "f1": 0.6666666666666665,
+       "tp": 3,
+       "fp": 2,
+       "fn": 1
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 24.80330580001464,
+     "latency_p95_s": 48.82599095000762,
+     "latency_mean_s": 29.004305293333406,
+     "ttft_p50_s": 2.2930125999846496,
+     "prefill_tok_s": 42.78414670048678,
+     "decode_tok_s": 5.851500486279847,
+     "decode_step_ms": 205.53253092452513,
+     "prefill_tokens_mean": 430.73333333333335,
+     "prefix_hit_tokens_mean": 50.4,
+     "out_tokens_mean": 91.13333333333334,
+     "forward_passes_mean": 75.13333333333334,
+     "decode_forwards_mean": 65.53333333333333,
+     "forced_share": 0.17776152158010242,
+     "mask_ms_per_token": 2.65426334293826,
+     "head_ms_per_step": 38.661495031825076,
+     "argmax_first_hit_rate": 0.9497907949790795,
+     "mask_cache_hit_rate": 0.10985178727114212,
+     "sparse_step_share": 0.3748910200523104,
+     "budget_cutoffs": 1,
+     "snapshot_copies_mean": 13.933333333333334,
+     "snapshot_ms_per_copy": 11.733403826816426,
+     "snapshot_mb": 24.9140625,
+     "cache_mb_max": 34.0078125,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "pl_fieldwise_k0": {
+   "config": {
+    "name": "pl_fieldwise_k0",
+    "group": "prompt",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 0,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.6666666666666666,
+    "errors": 0,
+    "grounding_rate": 0.903809523809524,
+    "fields": {
+     "overall": {
+      "precision": 0.7513513513513513,
+      "recall": 0.6847290640394089,
+      "f1": 0.7164948453608248,
+      "tp": 139,
+      "fp": 46,
+      "fn": 64
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 2
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.9230769230769231,
+       "f1": 0.8571428571428571,
+       "tp": 12,
+       "fp": 3,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.5,
+       "recall": 0.35714285714285715,
+       "f1": 0.41666666666666663,
+       "tp": 5,
+       "fp": 5,
+       "fn": 9
+      },
+      "date-time": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 3,
+       "fn": 3
+      },
+      "email": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 6
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 15,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.5,
+       "recall": 0.5,
+       "f1": 0.5,
+       "tp": 4,
+       "fp": 4,
+       "fn": 4
+      },
+      "integer": {
+       "precision": 0.75,
+       "recall": 0.5,
+       "f1": 0.6,
+       "tp": 3,
+       "fp": 1,
+       "fn": 3
+      },
+      "integer-count": {
+       "precision": 0.8571428571428571,
+       "recall": 0.7058823529411765,
+       "f1": 0.7741935483870968,
+       "tp": 12,
+       "fp": 2,
+       "fn": 5
+      },
+      "money": {
+       "precision": 0.95,
+       "recall": 0.95,
+       "f1": 0.9500000000000001,
+       "tp": 19,
+       "fp": 1,
+       "fn": 1
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 0.6666666666666666,
+       "f1": 0.8,
+       "tp": 2,
+       "fp": 0,
+       "fn": 1
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 5,
+       "fn": 5
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.4444444444444444,
+       "f1": 0.5333333333333333,
+       "tp": 4,
+       "fp": 2,
+       "fn": 5
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.25,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 0,
+       "fn": 3
+      },
+      "string": {
+       "precision": 0.7142857142857143,
+       "recall": 0.6976744186046512,
+       "f1": 0.7058823529411765,
+       "tp": 30,
+       "fp": 12,
+       "fn": 13
+      },
+      "string-list": {
+       "precision": 0.8055555555555556,
+       "recall": 0.9354838709677419,
+       "f1": 0.8656716417910448,
+       "tp": 29,
+       "fp": 7,
+       "fn": 2
+      },
+      "uri": {
+       "precision": 0.75,
+       "recall": 0.75,
+       "f1": 0.75,
+       "tp": 3,
+       "fp": 1,
+       "fn": 1
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 33.81735759996809,
+     "latency_p95_s": 41.555798640009016,
+     "latency_mean_s": 32.74725323333405,
+     "ttft_p50_s": 2.3960388000123203,
+     "prefill_tok_s": 66.53904295007051,
+     "decode_tok_s": 5.638021940244602,
+     "decode_step_ms": 206.65252239990514,
+     "prefill_tokens_mean": 908.7333333333333,
+     "prefix_hit_tokens_mean": 50.4,
+     "out_tokens_mean": 86.06666666666666,
+     "forward_passes_mean": 74.26666666666667,
+     "decode_forwards_mean": 66.66666666666667,
+     "forced_share": 0.12161115414407436,
+     "mask_ms_per_token": 2.20481463875523,
+     "head_ms_per_step": 44.36825897085956,
+     "argmax_first_hit_rate": 0.9891956782713085,
+     "mask_cache_hit_rate": 0.07467811158798283,
+     "sparse_step_share": 0.2849785407725322,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.933333333333334,
+     "snapshot_ms_per_copy": 11.763213397589686,
+     "snapshot_mb": 24.9140625,
+     "cache_mb_max": 29.53125,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "pl_fieldwise_k3": {
+   "config": {
+    "name": "pl_fieldwise_k3",
+    "group": "prompt",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 3,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8666666666666667,
+    "errors": 0,
+    "grounding_rate": 0.9211111111111111,
+    "fields": {
+     "overall": {
+      "precision": 0.8019323671497585,
+      "recall": 0.8177339901477833,
+      "f1": 0.8097560975609757,
+      "tp": 166,
+      "fp": 41,
+      "fn": 37
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8666666666666667,
+       "recall": 1.0,
+       "f1": 0.9285714285714286,
+       "tp": 13,
+       "fp": 2,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.7142857142857143,
+       "recall": 0.7142857142857143,
+       "f1": 0.7142857142857143,
+       "tp": 10,
+       "fp": 4,
+       "fn": 4
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.4,
+       "recall": 0.3333333333333333,
+       "f1": 0.3636363636363636,
+       "tp": 2,
+       "fp": 3,
+       "fn": 4
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 15,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.75,
+       "f1": 0.7058823529411765,
+       "tp": 6,
+       "fp": 3,
+       "fn": 2
+      },
+      "integer": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 4,
+       "fp": 2,
+       "fn": 2
+      },
+      "integer-count": {
+       "precision": 0.8,
+       "recall": 0.7058823529411765,
+       "f1": 0.7500000000000001,
+       "tp": 12,
+       "fp": 3,
+       "fn": 5
+      },
+      "money": {
+       "precision": 0.9,
+       "recall": 0.9,
+       "f1": 0.9,
+       "tp": 18,
+       "fp": 2,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.25,
+       "recall": 0.2,
+       "f1": 0.22222222222222224,
+       "tp": 1,
+       "fp": 3,
+       "fn": 4
+      },
+      "person-name": {
+       "precision": 0.8888888888888888,
+       "recall": 0.8888888888888888,
+       "f1": 0.8888888888888888,
+       "tp": 8,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 0.5,
+       "f1": 0.5,
+       "tp": 2,
+       "fp": 2,
+       "fn": 2
+      },
+      "string": {
+       "precision": 0.7906976744186046,
+       "recall": 0.7906976744186046,
+       "f1": 0.7906976744186046,
+       "tp": 34,
+       "fp": 9,
+       "fn": 9
+      },
+      "string-list": {
+       "precision": 0.8285714285714286,
+       "recall": 0.9354838709677419,
+       "f1": 0.8787878787878788,
+       "tp": 29,
+       "fp": 6,
+       "fn": 2
+      },
+      "uri": {
+       "precision": 0.8,
+       "recall": 1.0,
+       "f1": 0.888888888888889,
+       "tp": 4,
+       "fp": 1,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 39.34341920004226,
+     "latency_p95_s": 52.04054501001374,
+     "latency_mean_s": 41.733878473336034,
+     "ttft_p50_s": 2.976873199979309,
+     "prefill_tok_s": 80.59627388004114,
+     "decode_tok_s": 5.486331135703508,
+     "decode_step_ms": 207.81784330882553,
+     "prefill_tokens_mean": 1568.3333333333333,
+     "prefix_hit_tokens_mean": 50.4,
+     "out_tokens_mean": 97.33333333333333,
+     "forward_passes_mean": 85.73333333333333,
+     "decode_forwards_mean": 78.2,
+     "forced_share": 0.10684931506849316,
+     "mask_ms_per_token": 2.1032241551706172,
+     "head_ms_per_step": 46.262759641928305,
+     "argmax_first_hit_rate": 0.999,
+     "mask_cache_hit_rate": 0.05605381165919283,
+     "sparse_step_share": 0.2526158445440957,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.933333333333334,
+     "snapshot_ms_per_copy": 11.976778467684877,
+     "snapshot_mb": 24.9140625,
+     "cache_mb_max": 29.90625,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "pl_single_none": {
+   "config": {
+    "name": "pl_single_none",
+    "group": "prompt",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "none",
+    "k": 0,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.6,
+    "errors": 0,
+    "grounding_rate": 0.9491245791245791,
+    "fields": {
+     "overall": {
+      "precision": 0.7931034482758621,
+      "recall": 0.7931034482758621,
+      "f1": 0.7931034482758621,
+      "tp": 161,
+      "fp": 42,
+      "fn": 42
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 2,
+       "fp": 1,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.7333333333333333,
+       "recall": 0.8461538461538461,
+       "f1": 0.7857142857142856,
+       "tp": 11,
+       "fp": 4,
+       "fn": 2
+      },
+      "date": {
+       "precision": 0.4166666666666667,
+       "recall": 0.35714285714285715,
+       "f1": 0.3846153846153846,
+       "tp": 5,
+       "fp": 7,
+       "fn": 9
+      },
+      "date-time": {
+       "precision": 0.3333333333333333,
+       "recall": 0.3333333333333333,
+       "f1": 0.3333333333333333,
+       "tp": 1,
+       "fp": 2,
+       "fn": 2
+      },
+      "email": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 4,
+       "fp": 2,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 0.8666666666666667,
+       "recall": 0.8666666666666667,
+       "f1": 0.8666666666666667,
+       "tp": 13,
+       "fp": 2,
+       "fn": 2
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.75,
+       "f1": 0.7058823529411765,
+       "tp": 6,
+       "fp": 3,
+       "fn": 2
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.8947368421052632,
+       "recall": 1.0,
+       "f1": 0.9444444444444444,
+       "tp": 17,
+       "fp": 2,
+       "fn": 0
+      },
+      "money": {
+       "precision": 0.9473684210526315,
+       "recall": 0.9,
+       "f1": 0.9230769230769231,
+       "tp": 18,
+       "fp": 1,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.5,
+       "recall": 0.6,
+       "f1": 0.5454545454545454,
+       "tp": 3,
+       "fp": 3,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 3,
+       "fp": 0,
+       "fn": 6
+      },
+      "phone": {
+       "precision": 0.75,
+       "recall": 0.75,
+       "f1": 0.75,
+       "tp": 3,
+       "fp": 1,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8,
+       "recall": 0.8372093023255814,
+       "f1": 0.8181818181818183,
+       "tp": 36,
+       "fp": 9,
+       "fn": 7
+      },
+      "string-list": {
+       "precision": 0.9655172413793104,
+       "recall": 0.9032258064516129,
+       "f1": 0.9333333333333333,
+       "tp": 28,
+       "fp": 1,
+       "fn": 3
+      },
+      "uri": {
+       "precision": 0.3333333333333333,
+       "recall": 0.5,
+       "f1": 0.4,
+       "tp": 2,
+       "fp": 4,
+       "fn": 2
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 31.594625400030054,
+     "latency_p95_s": 41.03422644000384,
+     "latency_mean_s": 28.856961279998846,
+     "ttft_p50_s": 1.8504107000189833,
+     "prefill_tok_s": 89.11992388043058,
+     "decode_tok_s": 5.388554255808889,
+     "decode_step_ms": 207.82831623745383,
+     "prefill_tokens_mean": 228.2,
+     "prefix_hit_tokens_mean": 168.13333333333333,
+     "out_tokens_mean": 119.26666666666667,
+     "forward_passes_mean": 103.06666666666666,
+     "decode_forwards_mean": 87.86666666666666,
+     "forced_share": 0.25768585802124094,
+     "mask_ms_per_token": 2.617966490468089,
+     "head_ms_per_step": 44.04075647567901,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.04969879518072289,
+     "sparse_step_share": 0.2876506024096386,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.6666666666666666,
+     "snapshot_ms_per_copy": 11.480659991502762,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 35.015625,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "pl_single_k0": {
+   "config": {
+    "name": "pl_single_k0",
+    "group": "prompt",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 0,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8666666666666667,
+    "errors": 0,
+    "grounding_rate": 0.9051189483299574,
+    "fields": {
+     "overall": {
+      "precision": 0.30111524163568776,
+      "recall": 0.7980295566502463,
+      "f1": 0.43724696356275305,
+      "tp": 162,
+      "fp": 376,
+      "fn": 41
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 2,
+       "fp": 1,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.7142857142857143,
+       "recall": 0.7692307692307693,
+       "f1": 0.7407407407407408,
+       "tp": 10,
+       "fp": 4,
+       "fn": 3
+      },
+      "date": {
+       "precision": 0.9166666666666666,
+       "recall": 0.7857142857142857,
+       "f1": 0.8461538461538461,
+       "tp": 11,
+       "fp": 1,
+       "fn": 3
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8,
+       "recall": 0.6666666666666666,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 0.9333333333333333,
+       "recall": 0.9333333333333333,
+       "f1": 0.9333333333333333,
+       "tp": 14,
+       "fp": 1,
+       "fn": 1
+      },
+      "id-code": {
+       "precision": 0.625,
+       "recall": 0.625,
+       "f1": 0.625,
+       "tp": 5,
+       "fp": 3,
+       "fn": 3
+      },
+      "integer": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8333333333333334,
+       "f1": 0.8333333333333334,
+       "tp": 5,
+       "fp": 1,
+       "fn": 1
+      },
+      "integer-count": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8235294117647058,
+       "f1": 0.7368421052631577,
+       "tp": 14,
+       "fp": 7,
+       "fn": 3
+      },
+      "money": {
+       "precision": 0.8181818181818182,
+       "recall": 0.9,
+       "f1": 0.8571428571428572,
+       "tp": 18,
+       "fp": 4,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 3,
+       "fp": 0,
+       "fn": 6
+      },
+      "phone": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 4,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.7551020408163265,
+       "recall": 0.8604651162790697,
+       "f1": 0.8043478260869564,
+       "tp": 37,
+       "fp": 12,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 0.06162464985994398,
+       "recall": 0.7096774193548387,
+       "f1": 0.1134020618556701,
+       "tp": 22,
+       "fp": 335,
+       "fn": 9
+      },
+      "uri": {
+       "precision": 0.4,
+       "recall": 0.5,
+       "f1": 0.4444444444444445,
+       "tp": 2,
+       "fp": 3,
+       "fn": 2
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 36.18831220001448,
+     "latency_p95_s": 100.37395767997354,
+     "latency_mean_s": 43.95427730000035,
+     "ttft_p50_s": 1.9066189000150189,
+     "prefill_tok_s": 92.79658021735324,
+     "decode_tok_s": 5.1072935251656535,
+     "decode_step_ms": 211.58811665936045,
+     "prefill_tokens_mean": 340.73333333333335,
+     "prefix_hit_tokens_mean": 393.2,
+     "out_tokens_mean": 173.6,
+     "forward_passes_mean": 156.8,
+     "decode_forwards_mean": 141.26666666666668,
+     "forced_share": 0.18241167434715821,
+     "mask_ms_per_token": 2.3387883527205706,
+     "head_ms_per_step": 41.70338788120966,
+     "argmax_first_hit_rate": 0.9951083158630328,
+     "mask_cache_hit_rate": 0.06904650070455613,
+     "sparse_step_share": 0.3278534523250352,
+     "budget_cutoffs": 1,
+     "snapshot_copies_mean": 0.6666666666666666,
+     "snapshot_ms_per_copy": 12.503389990888536,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 51.796875,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "abl_fw_all_on": {
+   "config": {
+    "name": "abl_fw_all_on",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 36.78325819998281,
+     "latency_p95_s": 49.32343492001528,
+     "latency_mean_s": 40.80869103998411,
+     "ttft_p50_s": 2.7062611999572255,
+     "prefill_tok_s": 74.01690922747099,
+     "decode_tok_s": 5.425500728831846,
+     "decode_step_ms": 208.04337274934343,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 2.118303995873583,
+     "head_ms_per_step": 47.90631496012554,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.055327868852459015,
+     "sparse_step_share": 0.23155737704918034,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.792115943060946,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "abl_fw_no_jump_forward": {
+   "config": {
+    "name": "abl_fw_no_jump_forward",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "jump_forward": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.9713128626692455,
+    "fields": {
+     "overall": {
+      "precision": 0.45588235294117646,
+      "recall": 0.8157894736842105,
+      "f1": 0.5849056603773585,
+      "tp": 62,
+      "fp": 74,
+      "fn": 14
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.6470588235294118,
+       "recall": 0.6470588235294118,
+       "f1": 0.6470588235294118,
+       "tp": 11,
+       "fp": 6,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 0.14864864864864866,
+       "recall": 1.0,
+       "f1": 0.25882352941176473,
+       "tp": 11,
+       "fp": 63,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 54.044706199958455,
+     "latency_p95_s": 73.25745277998503,
+     "latency_mean_s": 55.42211007998558,
+     "ttft_p50_s": 2.6980925999814644,
+     "prefill_tok_s": 73.51905038268085,
+     "decode_tok_s": 5.06762757542117,
+     "decode_step_ms": 208.80069788565362,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 160.2,
+     "forward_passes_mean": 152.4,
+     "decode_forwards_mean": 151.4,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 1.9542187252913261,
+     "head_ms_per_step": 43.19377371168087,
+     "argmax_first_hit_rate": 0.9947089947089947,
+     "mask_cache_hit_rate": 0.033169533169533166,
+     "sparse_step_share": 0.3034398034398034,
+     "budget_cutoffs": 3,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.443586959301129,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.2265625,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "abl_fw_no_token_healing": {
+   "config": {
+    "name": "abl_fw_no_token_healing",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "token_healing": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 37.02518380002584,
+     "latency_p95_s": 49.37613903998863,
+     "latency_mean_s": 41.02052948001074,
+     "ttft_p50_s": 2.836924800009001,
+     "prefill_tok_s": 72.87761290129153,
+     "decode_tok_s": 5.4268245657105485,
+     "decode_step_ms": 208.18445334836355,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 2.0886296853668203,
+     "head_ms_per_step": 47.586386884609425,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.055327868852459015,
+     "sparse_step_share": 0.23155737704918034,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.634400001376111,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "abl_fw_no_sparse_head": {
+   "config": {
+    "name": "abl_fw_no_sparse_head",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "sparse_head": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 38.96005649998551,
+     "latency_p95_s": 50.867564979975576,
+     "latency_mean_s": 42.43141098000342,
+     "ttft_p50_s": 2.758451200032141,
+     "prefill_tok_s": 72.73579800208462,
+     "decode_tok_s": 5.446673682225385,
+     "decode_step_ms": 207.25204226521637,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 2.5807557888574113,
+     "head_ms_per_step": 61.93352377075095,
+     "argmax_first_hit_rate": 0.9282786885245902,
+     "mask_cache_hit_rate": 0.0,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.8051376809582,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3840.9296875
+    }
+   }
+  },
+  "abl_fw_no_argmax_first": {
+   "config": {
+    "name": "abl_fw_no_argmax_first",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "argmax_first": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 37.09481290000258,
+     "latency_p95_s": 49.29924289999762,
+     "latency_mean_s": 40.909933600004294,
+     "ttft_p50_s": 2.7712843000190333,
+     "prefill_tok_s": 73.76935362828668,
+     "decode_tok_s": 5.435248908350947,
+     "decode_step_ms": 207.95482979250178,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 3.5251553680159544,
+     "head_ms_per_step": 47.50266618936964,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": 0.7295081967213115,
+     "sparse_step_share": 0.23155737704918034,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.792975361458957,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_fw_no_mask_cache": {
+   "config": {
+    "name": "abl_fw_no_mask_cache",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "mask_cache": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 36.88907080003992,
+     "latency_p95_s": 49.18779403998051,
+     "latency_mean_s": 41.0437141399947,
+     "ttft_p50_s": 2.6789327999576926,
+     "prefill_tok_s": 73.04680658218965,
+     "decode_tok_s": 5.417393332743588,
+     "decode_step_ms": 208.24123579900126,
+     "prefill_tokens_mean": 1194.4,
+     "prefix_hit_tokens_mean": 43.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 2.190953056009388,
+     "head_ms_per_step": 47.7348254096826,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.23155737704918034,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.8,
+     "snapshot_ms_per_copy": 11.949553623444576,
+     "snapshot_mb": 24.7734375,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_fw_no_snapshot_reuse": {
+   "config": {
+    "name": "abl_fw_no_snapshot_reuse",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "snapshot_reuse": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.975,
+    "fields": {
+     "overall": {
+      "precision": 0.8904109589041096,
+      "recall": 0.8552631578947368,
+      "f1": 0.8724832214765101,
+      "tp": 65,
+      "fp": 8,
+      "fn": 11
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.8235294117647058,
+       "recall": 0.8235294117647058,
+       "f1": 0.8235294117647058,
+       "tp": 14,
+       "fp": 3,
+       "fn": 3
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 11,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 53.890346199972555,
+     "latency_p95_s": 70.53891482000472,
+     "latency_mean_s": 58.65212187998695,
+     "ttft_p50_s": 2.7892400000127964,
+     "prefill_tok_s": 80.85841930130191,
+     "decode_tok_s": 5.457909752779569,
+     "decode_step_ms": 206.72637667261196,
+     "prefill_tokens_mean": 2762.2,
+     "prefix_hit_tokens_mean": 637.2,
+     "out_tokens_mean": 106.2,
+     "forward_passes_mean": 94.4,
+     "decode_forwards_mean": 86.6,
+     "forced_share": 0.10546139359698682,
+     "mask_ms_per_token": 2.0781199993124524,
+     "head_ms_per_step": 47.4840782781477,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.055327868852459015,
+     "sparse_step_share": 0.23155737704918034,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 11.8,
+     "snapshot_ms_per_copy": 10.95194406156286,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 29.109375,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_fw_all_off": {
+   "config": {
+    "name": "abl_fw_all_off",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "jump_forward": false,
+     "token_healing": false,
+     "sparse_head": false,
+     "argmax_first": false,
+     "mask_cache": false,
+     "snapshot_reuse": false,
+     "prefix_cache": false
+    },
+    "per_schema": 1,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 5,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 1.0,
+    "errors": 0,
+    "grounding_rate": 0.9713128626692455,
+    "fields": {
+     "overall": {
+      "precision": 0.45588235294117646,
+      "recall": 0.8157894736842105,
+      "f1": 0.5849056603773585,
+      "tp": 62,
+      "fp": 74,
+      "fn": 14
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.5,
+       "recall": 0.3333333333333333,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 1,
+       "fn": 2
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 5,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 7,
+       "fp": 0,
+       "fn": 0
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "percentage": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 0.5,
+       "f1": 0.6666666666666666,
+       "tp": 1,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.6470588235294118,
+       "recall": 0.6470588235294118,
+       "f1": 0.6470588235294118,
+       "tp": 11,
+       "fp": 6,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 0.14864864864864866,
+       "recall": 1.0,
+       "f1": 0.25882352941176473,
+       "tp": 11,
+       "fp": 63,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 5,
+     "latency_p50_s": 86.24270239996258,
+     "latency_p95_s": 98.68152361999964,
+     "latency_mean_s": 83.7717812799965,
+     "ttft_p50_s": 3.379288299998734,
+     "prefill_tok_s": 84.0576485343957,
+     "decode_tok_s": 5.101698291929044,
+     "decode_step_ms": 207.40626235120368,
+     "prefill_tokens_mean": 3399.4,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 160.2,
+     "forward_passes_mean": 152.4,
+     "decode_forwards_mean": 151.4,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 10.606053059010275,
+     "head_ms_per_step": 62.157031942412935,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 3,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 29.2265625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_single_all_on": {
+   "config": {
+    "name": "abl_single_all_on",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.9,
+    "errors": 0,
+    "grounding_rate": 0.9291233766233766,
+    "fields": {
+     "overall": {
+      "precision": 0.8541666666666666,
+      "recall": 0.8848920863309353,
+      "f1": 0.8692579505300353,
+      "tp": 123,
+      "fp": 21,
+      "fn": 16
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.8181818181818182,
+       "f1": 0.7826086956521738,
+       "tp": 9,
+       "fp": 3,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8333333333333334,
+       "f1": 0.8333333333333334,
+       "tp": 10,
+       "fp": 2,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 2,
+       "fp": 0,
+       "fn": 4
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8064516129032258,
+       "f1": 0.819672131147541,
+       "tp": 25,
+       "fp": 5,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 22,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 37.4469031500048,
+     "latency_p95_s": 47.698357045001465,
+     "latency_mean_s": 36.01920699999901,
+     "ttft_p50_s": 5.389247599989176,
+     "prefill_tok_s": 95.55958074372346,
+     "decode_tok_s": 5.197313764378648,
+     "decode_step_ms": 213.19445859279307,
+     "prefill_tokens_mean": 543.7,
+     "prefix_hit_tokens_mean": 395.7,
+     "out_tokens_mean": 132.2,
+     "forward_passes_mean": 115.3,
+     "decode_forwards_mean": 99.5,
+     "forced_share": 0.24205748865355523,
+     "mask_ms_per_token": 2.5492701596397342,
+     "head_ms_per_step": 45.8532638728508,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.04890219560878244,
+     "sparse_step_share": 0.2624750499001996,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.5,
+     "snapshot_ms_per_copy": 14.557459997013211,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 50.0625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_single_no_jump_forward": {
+   "config": {
+    "name": "abl_single_no_jump_forward",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "jump_forward": false
+    },
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.9,
+    "errors": 0,
+    "grounding_rate": 0.9434090909090909,
+    "fields": {
+     "overall": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8992805755395683,
+      "f1": 0.8650519031141869,
+      "tp": 125,
+      "fp": 25,
+      "fn": 14
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.9,
+       "recall": 0.9,
+       "f1": 0.9,
+       "tp": 9,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.8181818181818182,
+       "f1": 0.7826086956521738,
+       "tp": 9,
+       "fp": 3,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.7857142857142857,
+       "recall": 0.9166666666666666,
+       "f1": 0.8461538461538461,
+       "tp": 11,
+       "fp": 3,
+       "fn": 1
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 4,
+       "fp": 2,
+       "fn": 2
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8064516129032258,
+       "f1": 0.819672131147541,
+       "tp": 25,
+       "fp": 5,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 22,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 42.031875050015515,
+     "latency_p95_s": 52.823482485007844,
+     "latency_mean_s": 39.217324879998344,
+     "ttft_p50_s": 5.337757550005335,
+     "prefill_tok_s": 95.70426723081765,
+     "decode_tok_s": 4.731260885004543,
+     "decode_step_ms": 212.93864032916815,
+     "prefill_tokens_mean": 543.7,
+     "prefix_hit_tokens_mean": 395.7,
+     "out_tokens_mean": 134.9,
+     "forward_passes_mean": 134.9,
+     "decode_forwards_mean": 133.9,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 1.777515865096393,
+     "head_ms_per_step": 35.173387397910844,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.037064492216456635,
+     "sparse_step_share": 0.43587842846553004,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.5,
+     "snapshot_ms_per_copy": 15.766080003231764,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 50.15625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_single_no_token_healing": {
+   "config": {
+    "name": "abl_single_no_token_healing",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "token_healing": false
+    },
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.9,
+    "errors": 0,
+    "grounding_rate": 0.8882142857142858,
+    "fields": {
+     "overall": {
+      "precision": 0.8559322033898306,
+      "recall": 0.7266187050359713,
+      "f1": 0.7859922178988328,
+      "tp": 101,
+      "fp": 17,
+      "fn": 38
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.8,
+       "recall": 0.7272727272727273,
+       "f1": 0.761904761904762,
+       "tp": 8,
+       "fp": 2,
+       "fn": 3
+      },
+      "money": {
+       "precision": 0.9,
+       "recall": 0.75,
+       "f1": 0.8181818181818182,
+       "tp": 9,
+       "fp": 1,
+       "fn": 3
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 2,
+       "fp": 0,
+       "fn": 4
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.88,
+       "recall": 0.7096774193548387,
+       "f1": 0.7857142857142856,
+       "tp": 22,
+       "fp": 3,
+       "fn": 9
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 0.22727272727272727,
+       "f1": 0.37037037037037035,
+       "tp": 5,
+       "fp": 0,
+       "fn": 17
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 30.422185750008794,
+     "latency_p95_s": 45.995128784983535,
+     "latency_mean_s": 32.80950872999965,
+     "ttft_p50_s": 5.501887799997348,
+     "prefill_tok_s": 96.07222075188375,
+     "decode_tok_s": 5.170204205368657,
+     "decode_step_ms": 216.04160669019646,
+     "prefill_tokens_mean": 543.7,
+     "prefix_hit_tokens_mean": 395.7,
+     "out_tokens_mean": 118.4,
+     "forward_passes_mean": 102.2,
+     "decode_forwards_mean": 86.7,
+     "forced_share": 0.2626689189189189,
+     "mask_ms_per_token": 2.638698511189949,
+     "head_ms_per_step": 45.567342152585404,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.045819014891179836,
+     "sparse_step_share": 0.27376861397479957,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.5,
+     "snapshot_ms_per_copy": 14.416599983815104,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 49.2890625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_single_no_prefix_cache": {
+   "config": {
+    "name": "abl_single_no_prefix_cache",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "prefix_cache": false
+    },
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.9,
+    "errors": 0,
+    "grounding_rate": 0.9291233766233766,
+    "fields": {
+     "overall": {
+      "precision": 0.8541666666666666,
+      "recall": 0.8848920863309353,
+      "f1": 0.8692579505300353,
+      "tp": 123,
+      "fp": 21,
+      "fn": 16
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.8181818181818182,
+       "f1": 0.7826086956521738,
+       "tp": 9,
+       "fp": 3,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8333333333333334,
+       "f1": 0.8333333333333334,
+       "tp": 10,
+       "fp": 2,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 2,
+       "fp": 0,
+       "fn": 4
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8064516129032258,
+       "f1": 0.819672131147541,
+       "tp": 25,
+       "fp": 5,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 22,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 40.03228364998358,
+     "latency_p95_s": 48.085652970016234,
+     "latency_mean_s": 39.65206441999762,
+     "ttft_p50_s": 8.910721849970287,
+     "prefill_tok_s": 101.82984745443039,
+     "decode_tok_s": 5.174661638143477,
+     "decode_step_ms": 214.36811678436814,
+     "prefill_tokens_mean": 939.4,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 132.2,
+     "forward_passes_mean": 115.3,
+     "decode_forwards_mean": 99.5,
+     "forced_share": 0.24205748865355523,
+     "mask_ms_per_token": 2.549965168405677,
+     "head_ms_per_step": 45.884904790167305,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.04890219560878244,
+     "sparse_step_share": 0.2624750499001996,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 50.0625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "abl_single_all_off": {
+   "config": {
+    "name": "abl_single_all_off",
+    "group": "ablation",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {
+     "jump_forward": false,
+     "token_healing": false,
+     "sparse_head": false,
+     "argmax_first": false,
+     "mask_cache": false,
+     "snapshot_reuse": false,
+     "prefix_cache": false
+    },
+    "per_schema": 2,
+    "limit": null,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.9,
+    "errors": 0,
+    "grounding_rate": 0.9434090909090909,
+    "fields": {
+     "overall": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8992805755395683,
+      "f1": 0.8650519031141869,
+      "tp": 125,
+      "fp": 25,
+      "fn": 14
+     },
+     "by_type": {
+      "address": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "boolean": {
+       "precision": 0.8,
+       "recall": 0.8888888888888888,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 2,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.9,
+       "recall": 0.9,
+       "f1": 0.9,
+       "tp": 9,
+       "fp": 1,
+       "fn": 1
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "email": {
+       "precision": 0.8333333333333334,
+       "recall": 1.0,
+       "f1": 0.9090909090909091,
+       "tp": 5,
+       "fp": 1,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 10,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.6666666666666666,
+       "recall": 0.8,
+       "f1": 0.7272727272727272,
+       "tp": 4,
+       "fp": 2,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.8181818181818182,
+       "f1": 0.7826086956521738,
+       "tp": 9,
+       "fp": 3,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.7857142857142857,
+       "recall": 0.9166666666666666,
+       "f1": 0.8461538461538461,
+       "tp": 11,
+       "fp": 3,
+       "fn": 1
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.75,
+       "recall": 1.0,
+       "f1": 0.8571428571428571,
+       "tp": 3,
+       "fp": 1,
+       "fn": 0
+      },
+      "person-name": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 4,
+       "fp": 2,
+       "fn": 2
+      },
+      "phone": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 2,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.8333333333333334,
+       "recall": 0.8064516129032258,
+       "f1": 0.819672131147541,
+       "tp": 25,
+       "fp": 5,
+       "fn": 6
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 22,
+       "fp": 0,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.6666666666666666,
+       "tp": 3,
+       "fp": 3,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 45.666611900000134,
+     "latency_p95_s": 58.77584356497391,
+     "latency_mean_s": 47.375309419992846,
+     "ttft_p50_s": 9.04202275001444,
+     "prefill_tok_s": 100.91781779546176,
+     "decode_tok_s": 4.755222833673535,
+     "decode_step_ms": 211.8656254678918,
+     "prefill_tokens_mean": 939.4,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 134.9,
+     "forward_passes_mean": 134.9,
+     "decode_forwards_mean": 133.9,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 9.57009970417434,
+     "head_ms_per_step": 62.07270800569071,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 50.15625,
+     "peak_rss_mb": 3848.28515625
+    }
+   }
+  },
+  "int8_fieldwise": {
+   "config": {
+    "name": "int8_fieldwise",
+    "group": "int8",
+    "dataset": "examples",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": true,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.6,
+    "errors": 0,
+    "grounding_rate": 0.8379316979316979,
+    "fields": {
+     "overall": {
+      "precision": 0.6225490196078431,
+      "recall": 0.625615763546798,
+      "f1": 0.624078624078624,
+      "tp": 127,
+      "fp": 77,
+      "fn": 76
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 2,
+       "fn": 2
+      },
+      "boolean": {
+       "precision": 0.5714285714285714,
+       "recall": 0.6153846153846154,
+       "f1": 0.5925925925925927,
+       "tp": 8,
+       "fp": 6,
+       "fn": 5
+      },
+      "date": {
+       "precision": 0.35714285714285715,
+       "recall": 0.35714285714285715,
+       "f1": 0.35714285714285715,
+       "tp": 5,
+       "fp": 9,
+       "fn": 9
+      },
+      "date-time": {
+       "precision": 1.0,
+       "recall": 0.6666666666666666,
+       "f1": 0.8,
+       "tp": 2,
+       "fp": 0,
+       "fn": 1
+      },
+      "email": {
+       "precision": 0.14285714285714285,
+       "recall": 0.16666666666666666,
+       "f1": 0.15384615384615383,
+       "tp": 1,
+       "fp": 6,
+       "fn": 5
+      },
+      "enum": {
+       "precision": 0.9333333333333333,
+       "recall": 0.9333333333333333,
+       "f1": 0.9333333333333333,
+       "tp": 14,
+       "fp": 1,
+       "fn": 1
+      },
+      "id-code": {
+       "precision": 0.875,
+       "recall": 0.875,
+       "f1": 0.875,
+       "tp": 7,
+       "fp": 1,
+       "fn": 1
+      },
+      "integer": {
+       "precision": 0.4,
+       "recall": 0.3333333333333333,
+       "f1": 0.3636363636363636,
+       "tp": 2,
+       "fp": 3,
+       "fn": 4
+      },
+      "integer-count": {
+       "precision": 0.6363636363636364,
+       "recall": 0.4117647058823529,
+       "f1": 0.5,
+       "tp": 7,
+       "fp": 4,
+       "fn": 10
+      },
+      "money": {
+       "precision": 0.8125,
+       "recall": 0.65,
+       "f1": 0.7222222222222223,
+       "tp": 13,
+       "fp": 3,
+       "fn": 7
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 1,
+       "fp": 0,
+       "fn": 2
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 1.0,
+       "recall": 0.2,
+       "f1": 0.33333333333333337,
+       "tp": 1,
+       "fp": 0,
+       "fn": 4
+      },
+      "person-name": {
+       "precision": 0.625,
+       "recall": 0.5555555555555556,
+       "f1": 0.5882352941176471,
+       "tp": 5,
+       "fp": 3,
+       "fn": 4
+      },
+      "phone": {
+       "precision": 0.25,
+       "recall": 0.25,
+       "f1": 0.25,
+       "tp": 1,
+       "fp": 3,
+       "fn": 3
+      },
+      "string": {
+       "precision": 0.6585365853658537,
+       "recall": 0.627906976744186,
+       "f1": 0.6428571428571429,
+       "tp": 27,
+       "fp": 14,
+       "fn": 16
+      },
+      "string-list": {
+       "precision": 0.5918367346938775,
+       "recall": 0.9354838709677419,
+       "f1": 0.7249999999999999,
+       "tp": 29,
+       "fp": 20,
+       "fn": 2
+      },
+      "uri": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 4,
+       "fp": 2,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 36.4614992000279,
+     "latency_p95_s": 43.37024799998616,
+     "latency_mean_s": 36.85236011333375,
+     "ttft_p50_s": 2.3931482000043616,
+     "prefill_tok_s": 81.05943206265802,
+     "decode_tok_s": 5.945319060638399,
+     "decode_step_ms": 190.937361170335,
+     "prefill_tokens_mean": 1173.7333333333333,
+     "prefix_hit_tokens_mean": 50.4,
+     "out_tokens_mean": 103.4,
+     "forward_passes_mean": 90.53333333333333,
+     "decode_forwards_mean": 82.06666666666666,
+     "forced_share": 0.11283043197936815,
+     "mask_ms_per_token": 2.1220922963673434,
+     "head_ms_per_step": 49.06031146209739,
+     "argmax_first_hit_rate": 1.0,
+     "mask_cache_hit_rate": 0.036532951289398284,
+     "sparse_step_share": 0.20988538681948424,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 13.933333333333334,
+     "snapshot_ms_per_copy": 11.458920573639688,
+     "snapshot_mb": 24.9140625,
+     "cache_mb_max": 29.484375,
+     "peak_rss_mb": 7454.7265625
+    }
+   }
+  },
+  "int8_single": {
+   "config": {
+    "name": "int8_single",
+    "group": "int8",
+    "dataset": "examples",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": 3,
+    "limit": null,
+    "int8": true,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 15,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8,
+    "errors": 0,
+    "grounding_rate": 0.9476984126984128,
+    "fields": {
+     "overall": {
+      "precision": 0.8260869565217391,
+      "recall": 0.8423645320197044,
+      "f1": 0.8341463414634146,
+      "tp": 171,
+      "fp": 36,
+      "fn": 32
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.3333333333333333,
+       "recall": 0.5,
+       "f1": 0.4,
+       "tp": 1,
+       "fp": 2,
+       "fn": 1
+      },
+      "boolean": {
+       "precision": 0.7333333333333333,
+       "recall": 0.8461538461538461,
+       "f1": 0.7857142857142856,
+       "tp": 11,
+       "fp": 4,
+       "fn": 2
+      },
+      "date": {
+       "precision": 0.7857142857142857,
+       "recall": 0.7857142857142857,
+       "f1": 0.7857142857142857,
+       "tp": 11,
+       "fp": 3,
+       "fn": 3
+      },
+      "date-time": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "email": {
+       "precision": 0.6666666666666666,
+       "recall": 1.0,
+       "f1": 0.8,
+       "tp": 6,
+       "fp": 3,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 15,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.8888888888888888,
+       "recall": 1.0,
+       "f1": 0.9411764705882353,
+       "tp": 8,
+       "fp": 1,
+       "fn": 0
+      },
+      "integer": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 6,
+       "fp": 0,
+       "fn": 0
+      },
+      "integer-count": {
+       "precision": 0.75,
+       "recall": 0.7058823529411765,
+       "f1": 0.7272727272727272,
+       "tp": 12,
+       "fp": 4,
+       "fn": 5
+      },
+      "money": {
+       "precision": 0.8571428571428571,
+       "recall": 0.9,
+       "f1": 0.8780487804878048,
+       "tp": 18,
+       "fp": 3,
+       "fn": 2
+      },
+      "number": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 3,
+       "fp": 0,
+       "fn": 0
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 0
+      },
+      "percentage": {
+       "precision": 0.8,
+       "recall": 0.8,
+       "f1": 0.8000000000000002,
+       "tp": 4,
+       "fp": 1,
+       "fn": 1
+      },
+      "person-name": {
+       "precision": 1.0,
+       "recall": 0.3333333333333333,
+       "f1": 0.5,
+       "tp": 3,
+       "fp": 0,
+       "fn": 6
+      },
+      "phone": {
+       "precision": 0.6666666666666666,
+       "recall": 0.5,
+       "f1": 0.5714285714285715,
+       "tp": 2,
+       "fp": 1,
+       "fn": 2
+      },
+      "string": {
+       "precision": 0.7954545454545454,
+       "recall": 0.813953488372093,
+       "f1": 0.8045977011494252,
+       "tp": 35,
+       "fp": 9,
+       "fn": 8
+      },
+      "string-list": {
+       "precision": 0.96875,
+       "recall": 1.0,
+       "f1": 0.9841269841269841,
+       "tp": 31,
+       "fp": 1,
+       "fn": 0
+      },
+      "uri": {
+       "precision": 0.5,
+       "recall": 0.75,
+       "f1": 0.6,
+       "tp": 3,
+       "fp": 3,
+       "fn": 1
+      }
+     }
+    },
+    "speed": {
+     "n": 15,
+     "latency_p50_s": 30.00243200000841,
+     "latency_p95_s": 39.83773005001713,
+     "latency_mean_s": 29.20124947334407,
+     "ttft_p50_s": 1.7219187999726273,
+     "prefill_tok_s": 118.25294159256909,
+     "decode_tok_s": 5.485736837242669,
+     "decode_step_ms": 195.2572890250605,
+     "prefill_tokens_mean": 407.93333333333334,
+     "prefix_hit_tokens_mean": 527.6,
+     "out_tokens_mean": 118.46666666666667,
+     "forward_passes_mean": 102.73333333333333,
+     "decode_forwards_mean": 87.46666666666667,
+     "forced_share": 0.25604952166572875,
+     "mask_ms_per_token": 2.6109692145353143,
+     "head_ms_per_step": 44.06186096885723,
+     "argmax_first_hit_rate": 0.9989350372736954,
+     "mask_cache_hit_rate": 0.05068078668683813,
+     "sparse_step_share": 0.2897125567322239,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.6666666666666666,
+     "snapshot_ms_per_copy": 13.88306999579072,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 49.5,
+     "peak_rss_mb": 7454.7265625
+    }
+   }
+  },
+  "pq_single": {
+   "config": {
+    "name": "pq_single",
+    "group": "paraloq",
+    "dataset": "paraloq",
+    "strategy": "single",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": 10,
+    "int8": false,
+    "max_new_tokens": 640
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.7,
+    "errors": 0,
+    "grounding_rate": 0.90625,
+    "fields": {
+     "overall": {
+      "precision": 0.5165289256198347,
+      "recall": 0.6906077348066298,
+      "f1": 0.591016548463357,
+      "tp": 125,
+      "fp": 117,
+      "fn": 56
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 4,
+       "fn": 5
+      },
+      "boolean": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.6666666666666666,
+       "recall": 0.5882352941176471,
+       "f1": 0.625,
+       "tp": 10,
+       "fp": 5,
+       "fn": 7
+      },
+      "date-time": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "email": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 19,
+       "fp": 0,
+       "fn": 0
+      },
+      "id-code": {
+       "precision": 0.42857142857142855,
+       "recall": 0.42857142857142855,
+       "f1": 0.42857142857142855,
+       "tp": 3,
+       "fp": 4,
+       "fn": 4
+      },
+      "integer": {
+       "precision": 0.8,
+       "recall": 0.5,
+       "f1": 0.6153846153846154,
+       "tp": 4,
+       "fp": 1,
+       "fn": 4
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 1,
+       "fn": 1
+      },
+      "number": {
+       "precision": 0.9,
+       "recall": 0.9,
+       "f1": 0.9,
+       "tp": 9,
+       "fp": 1,
+       "fn": 1
+      },
+      "other": {
+       "precision": 0.46153846153846156,
+       "recall": 0.35294117647058826,
+       "f1": 0.4000000000000001,
+       "tp": 6,
+       "fp": 7,
+       "fn": 11
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.3698630136986301,
+       "recall": 0.7605633802816901,
+       "f1": 0.49769585253456217,
+       "tp": 54,
+       "fp": 92,
+       "fn": 17
+      },
+      "string-list": {
+       "precision": 0.9090909090909091,
+       "recall": 0.7142857142857143,
+       "f1": 0.8,
+       "tp": 10,
+       "fp": 1,
+       "fn": 4
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 50.13784904999193,
+     "latency_p95_s": 120.20200908501567,
+     "latency_mean_s": 60.37711976000573,
+     "ttft_p50_s": 13.673072199977469,
+     "prefill_tok_s": 99.23292899158011,
+     "decode_tok_s": 5.466664323465039,
+     "decode_step_ms": 217.50268997052615,
+     "prefill_tokens_mean": 1274.0,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 214.9,
+     "forward_passes_mean": 165.7,
+     "decode_forwards_mean": 139.6,
+     "forced_share": 0.347603536528618,
+     "mask_ms_per_token": 3.0229000725332362,
+     "head_ms_per_step": 55.23782367998244,
+     "argmax_first_hit_rate": 0.9991980753809142,
+     "mask_cache_hit_rate": 0.03281027104136947,
+     "sparse_step_share": 0.11055634807417974,
+     "budget_cutoffs": 1,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 66.703125,
+     "peak_rss_mb": 4217.65625
+    }
+   }
+  },
+  "pq_fieldwise": {
+   "config": {
+    "name": "pq_fieldwise",
+    "group": "paraloq",
+    "dataset": "paraloq",
+    "strategy": "fieldwise",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": 10,
+    "int8": false,
+    "max_new_tokens": 768
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8,
+    "errors": 0,
+    "grounding_rate": 0.8731168831168832,
+    "fields": {
+     "overall": {
+      "precision": 0.7828947368421053,
+      "recall": 0.6574585635359116,
+      "f1": 0.7147147147147147,
+      "tp": 119,
+      "fp": 33,
+      "fn": 62
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 3,
+       "fn": 5
+      },
+      "boolean": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "date": {
+       "precision": 0.9090909090909091,
+       "recall": 0.5882352941176471,
+       "f1": 0.7142857142857143,
+       "tp": 10,
+       "fp": 1,
+       "fn": 7
+      },
+      "date-time": {
+       "precision": 0.6666666666666666,
+       "recall": 0.6666666666666666,
+       "f1": 0.6666666666666666,
+       "tp": 2,
+       "fp": 1,
+       "fn": 1
+      },
+      "email": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 4,
+       "fp": 0,
+       "fn": 0
+      },
+      "enum": {
+       "precision": 0.9473684210526315,
+       "recall": 0.9473684210526315,
+       "f1": 0.9473684210526315,
+       "tp": 18,
+       "fp": 1,
+       "fn": 1
+      },
+      "id-code": {
+       "precision": 0.2857142857142857,
+       "recall": 0.2857142857142857,
+       "f1": 0.2857142857142857,
+       "tp": 2,
+       "fp": 5,
+       "fn": 5
+      },
+      "integer": {
+       "precision": 0.625,
+       "recall": 0.625,
+       "f1": 0.625,
+       "tp": 5,
+       "fp": 3,
+       "fn": 3
+      },
+      "integer-count": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 2,
+       "fp": 0,
+       "fn": 0
+      },
+      "money": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 1,
+       "fn": 1
+      },
+      "number": {
+       "precision": 0.8888888888888888,
+       "recall": 0.8,
+       "f1": 0.8421052631578948,
+       "tp": 8,
+       "fp": 1,
+       "fn": 2
+      },
+      "other": {
+       "precision": 0.6666666666666666,
+       "recall": 0.35294117647058826,
+       "f1": 0.46153846153846156,
+       "tp": 6,
+       "fp": 3,
+       "fn": 11
+      },
+      "phone": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      },
+      "string": {
+       "precision": 0.7704918032786885,
+       "recall": 0.6619718309859155,
+       "f1": 0.712121212121212,
+       "tp": 47,
+       "fp": 14,
+       "fn": 24
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 0.8571428571428571,
+       "f1": 0.923076923076923,
+       "tp": 12,
+       "fp": 0,
+       "fn": 2
+      },
+      "uri": {
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0,
+       "tp": 1,
+       "fp": 0,
+       "fn": 0
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 49.345537599991076,
+     "latency_p95_s": 77.38294981002687,
+     "latency_mean_s": 48.38192377000814,
+     "ttft_p50_s": 4.962086300016381,
+     "prefill_tok_s": 73.28561955817868,
+     "decode_tok_s": 5.447128119119303,
+     "decode_step_ms": 209.6360566700449,
+     "prefill_tokens_mean": 1439.4,
+     "prefix_hit_tokens_mean": 48.6,
+     "out_tokens_mean": 122.4,
+     "forward_passes_mean": 106.9,
+     "decode_forwards_mean": 93.7,
+     "forced_share": 0.15849673202614378,
+     "mask_ms_per_token": 2.200405725709714,
+     "head_ms_per_step": 54.989222667978275,
+     "argmax_first_hit_rate": 0.9956896551724138,
+     "mask_cache_hit_rate": 0.02761904761904762,
+     "sparse_step_share": 0.11619047619047619,
+     "budget_cutoffs": 3,
+     "snapshot_copies_mean": 15.4,
+     "snapshot_ms_per_copy": 12.8867746755638,
+     "snapshot_mb": 30.703125,
+     "cache_mb_max": 35.0859375,
+     "peak_rss_mb": 4217.65625
+    }
+   }
+  },
+  "pq_single_free": {
+   "config": {
+    "name": "pq_single_free",
+    "group": "paraloq",
+    "dataset": "paraloq",
+    "strategy": "single",
+    "constrained": false,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": 10,
+    "int8": false,
+    "max_new_tokens": 640
+   },
+   "summary": {
+    "n": 10,
+    "parse_rate": 0.3,
+    "compliance_rate": 0.1,
+    "full_valid_rate": 0.1,
+    "errors": 0,
+    "grounding_rate": 0.5,
+    "fields": {
+     "overall": {
+      "precision": 0.43902439024390244,
+      "recall": 0.09944751381215469,
+      "f1": 0.16216216216216214,
+      "tp": 18,
+      "fp": 23,
+      "fn": 163
+     },
+     "by_type": {
+      "address": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 5
+      },
+      "boolean": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "date": {
+       "precision": 0.3333333333333333,
+       "recall": 0.058823529411764705,
+       "f1": 0.1,
+       "tp": 1,
+       "fp": 2,
+       "fn": 16
+      },
+      "date-time": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 3
+      },
+      "email": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 4
+      },
+      "enum": {
+       "precision": 1.0,
+       "recall": 0.2631578947368421,
+       "f1": 0.4166666666666667,
+       "tp": 5,
+       "fp": 0,
+       "fn": 14
+      },
+      "id-code": {
+       "precision": 1.0,
+       "recall": 0.2857142857142857,
+       "f1": 0.4444444444444445,
+       "tp": 2,
+       "fp": 0,
+       "fn": 5
+      },
+      "integer": {
+       "precision": 0.6666666666666666,
+       "recall": 0.25,
+       "f1": 0.36363636363636365,
+       "tp": 2,
+       "fp": 1,
+       "fn": 6
+      },
+      "integer-count": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 2
+      },
+      "money": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 1,
+       "fn": 1
+      },
+      "number": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 1,
+       "fn": 10
+      },
+      "other": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 16,
+       "fn": 17
+      },
+      "phone": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      },
+      "string": {
+       "precision": 0.75,
+       "recall": 0.08450704225352113,
+       "f1": 0.1518987341772152,
+       "tp": 6,
+       "fp": 2,
+       "fn": 65
+      },
+      "string-list": {
+       "precision": 1.0,
+       "recall": 0.14285714285714285,
+       "f1": 0.25,
+       "tp": 2,
+       "fp": 0,
+       "fn": 12
+      },
+      "uri": {
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0,
+       "tp": 0,
+       "fp": 0,
+       "fn": 1
+      }
+     }
+    },
+    "speed": {
+     "n": 10,
+     "latency_p50_s": 89.04147234998527,
+     "latency_p95_s": 153.83811616497982,
+     "latency_mean_s": 88.92172031999799,
+     "ttft_p50_s": 10.133856750006089,
+     "prefill_tok_s": 130.1261236832534,
+     "decode_tok_s": 5.209172290583461,
+     "decode_step_ms": 191.96907766089524,
+     "prefill_tokens_mean": 1274.0,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 313.8,
+     "forward_passes_mean": 314.8,
+     "decode_forwards_mean": 313.8,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 0.0,
+     "head_ms_per_step": 59.936266412130905,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 74.4140625,
+     "peak_rss_mb": 3950.84765625
+    }
+   }
+  },
+  "jsb_constrained": {
+   "config": {
+    "name": "jsb_constrained",
+    "group": "jsb",
+    "dataset": "jsb",
+    "strategy": "jsb",
+    "constrained": true,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": 24,
+    "int8": false,
+    "max_new_tokens": 256
+   },
+   "summary": {
+    "n": 24,
+    "parse_rate": 1.0,
+    "compliance_rate": 1.0,
+    "full_valid_rate": 0.8333333333333334,
+    "errors": 0,
+    "grounding_rate": null,
+    "speed": {
+     "n": 24,
+     "latency_p50_s": 11.254953750001732,
+     "latency_p95_s": 22.09430491500243,
+     "latency_mean_s": 11.55033969583019,
+     "ttft_p50_s": 1.7359614000015426,
+     "prefill_tok_s": 86.9729370192626,
+     "decode_tok_s": 5.4929524068856965,
+     "decode_step_ms": 206.35007309085702,
+     "prefill_tokens_mean": 149.20833333333334,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 45.041666666666664,
+     "forward_passes_mean": 39.333333333333336,
+     "decode_forwards_mean": 33.291666666666664,
+     "forced_share": 0.242368177613321,
+     "mask_ms_per_token": 2.5738383367855526,
+     "head_ms_per_step": 45.107729793756505,
+     "argmax_first_hit_rate": 0.9932885906040269,
+     "mask_cache_hit_rate": 0.05982905982905983,
+     "sparse_step_share": 0.27228327228327226,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 25.734375,
+     "peak_rss_mb": 4217.65625
+    }
+   }
+  },
+  "jsb_free": {
+   "config": {
+    "name": "jsb_free",
+    "group": "jsb",
+    "dataset": "jsb",
+    "strategy": "jsb",
+    "constrained": false,
+    "mode": "cards",
+    "k": 1,
+    "engine": {},
+    "per_schema": null,
+    "limit": 24,
+    "int8": false,
+    "max_new_tokens": 256
+   },
+   "summary": {
+    "n": 24,
+    "parse_rate": 0.9166666666666666,
+    "compliance_rate": 0.625,
+    "full_valid_rate": 0.625,
+    "errors": 0,
+    "grounding_rate": null,
+    "speed": {
+     "n": 24,
+     "latency_p50_s": 23.983612849988276,
+     "latency_p95_s": 60.89716611498442,
+     "latency_mean_s": 29.50543495833699,
+     "ttft_p50_s": 1.4253586500126403,
+     "prefill_tok_s": 112.42779833968162,
+     "decode_tok_s": 5.530230717716177,
+     "decode_step_ms": 180.82428221240122,
+     "prefill_tokens_mean": 149.20833333333334,
+     "prefix_hit_tokens_mean": 0.0,
+     "out_tokens_mean": 117.125,
+     "forward_passes_mean": 118.125,
+     "decode_forwards_mean": 117.125,
+     "forced_share": 0.0,
+     "mask_ms_per_token": 0.0,
+     "head_ms_per_step": 59.255155999096466,
+     "argmax_first_hit_rate": null,
+     "mask_cache_hit_rate": null,
+     "sparse_step_share": 0.0,
+     "budget_cutoffs": 0,
+     "snapshot_copies_mean": 0.0,
+     "snapshot_ms_per_copy": null,
+     "snapshot_mb": 0.0,
+     "cache_mb_max": 29.9765625,
+     "peak_rss_mb": 3950.84765625
+    }
+   }
+  }
+ },
+ "micro": {
+  "default_threads": 6,
+  "threads": [
+   {
+    "prefill_tok_s": 40.822692058801074,
+    "prefill_s": 6.271022000000812,
+    "decode_step_ms": 240.61178333552866,
+    "decode_tok_s": 4.15607243393196,
+    "threads": 1
+   },
+   {
+    "prefill_tok_s": 71.50432930804729,
+    "prefill_s": 3.5802027999889106,
+    "decode_step_ms": 232.42111666574297,
+    "decode_tok_s": 4.302535046495593,
+    "threads": 2
+   },
+   {
+    "prefill_tok_s": 96.32438561338523,
+    "prefill_s": 2.6576862999936566,
+    "decode_step_ms": 262.7256999985548,
+    "decode_tok_s": 3.8062511585486343,
+    "threads": 4
+   },
+   {
+    "prefill_tok_s": 118.3642066641028,
+    "prefill_s": 2.1628159999963827,
+    "decode_step_ms": 244.6878166665556,
+    "decode_tok_s": 4.086840177100988,
+    "threads": 6
+   },
+   {
+    "prefill_tok_s": 124.77428526466379,
+    "prefill_s": 2.051704800047446,
+    "decode_step_ms": 254.71771667071152,
+    "decode_tok_s": 3.9259145891793557,
+    "threads": 8
+   },
+   {
+    "prefill_tok_s": 117.22388920227988,
+    "prefill_s": 2.183855200011749,
+    "decode_step_ms": 282.232433334381,
+    "decode_tok_s": 3.5431788904828956,
+    "threads": 12
+   }
+  ],
+  "head": {
+   "dense_ms": 55.30263999826275,
+   "sparse_2_ms": 0.011900000390596688,
+   "sparse_16_ms": 0.014305001241154969,
+   "sparse_256_ms": 0.08864499977789819,
+   "sparse_4096_ms": 3.242584998952225,
+   "sparse_32768_ms": 27.107874999637716
+  },
+  "snapshot": {
+   "doc_tokens": 400,
+   "cache_mb": 29.0625,
+   "copy_ms": 8.113549998961389
+  },
+  "snapshot_100": {
+   "doc_tokens": 100,
+   "cache_mb": 22.03125,
+   "copy_ms": 7.125030003953725
+  },
+  "masks": {
+   "structural (object start)": {
+    "allowed": 2,
+    "cold_ms": 0.9807999595068395,
+    "cached_ms": 0.0013239996042102575,
+    "trie_only_ms": 0.519599998369813,
+    "trie_only_allowed": 2
+   },
+   "string body": {
+    "allowed": 245430,
+    "cold_ms": 6.8799000000581145,
+    "cached_ms": 0.001996000064536929,
+    "trie_only_ms": 1174.7861999901943,
+    "trie_only_allowed": 245430
+   },
+   "number": {
+    "allowed": 12,
+    "cold_ms": 1.3709000195376575,
+    "cached_ms": 0.0015740003436803818,
+    "trie_only_ms": 0.9622999932616949,
+    "trie_only_allowed": 12
+   },
+   "enum value": {
+    "allowed": 12,
+    "cold_ms": 1.2956999707967043,
+    "cached_ms": 0.001623999560251832,
+    "trie_only_ms": 1.2371999910101295,
+    "trie_only_allowed": 12
+   },
+   "boolean": {
+    "allowed": 8,
+    "cold_ms": 0.9852999937720597,
+    "cached_ms": 0.0015600002370774746,
+    "trie_only_ms": 0.9428999619558454,
+    "trie_only_allowed": 8
+   }
+  },
+  "dtype": {
+   "bf16": {
+    "prefill_tok_s": 16.756472632598523,
+    "prefill_s": 7.63883920002263,
+    "decode_step_ms": 1412.2506749990862,
+    "decode_tok_s": 0.7080895889822443,
+    "weights_mb": 1435.0758056640625
+   },
+   "int8": {
+    "prefill_tok_s": 124.87903563413003,
+    "prefill_s": 1.0249918999616057,
+    "decode_step_ms": 221.05428749637213,
+    "decode_tok_s": 4.523775635957351,
+    "weights_mb": 1941.901611328125
+   },
+   "fp32": {
+    "prefill_tok_s": 86.64641351766365,
+    "prefill_s": 1.4772683000192046,
+    "decode_step_ms": 237.10048750217538,
+    "decode_tok_s": 4.217621020247059,
+    "weights_mb": 2870.151611328125
+   }
+  }
+ },
+ "jsb_support": {
+  "Github_easy": {
+   "schemas": 577,
+   "supported": 551,
+   "rate": 0.9549393414211439,
+   "top_unsupported": [
+    [
+     "keyword not supported",
+     14
+    ],
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     11
+    ],
+    [
+     "recursive schema via #/definitions/result",
+     1
+    ]
+   ]
+  },
+  "Github_medium": {
+   "schemas": 586,
+   "supported": 492,
+   "rate": 0.8395904436860068,
+   "top_unsupported": [
+    [
+     "keyword not supported",
+     52
+    ],
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     34
+    ],
+    [
+     "recursive schema via #/definitions/component",
+     1
+    ],
+    [
+     "recursive schema via #/definitions/outputItem",
+     1
+    ]
+   ]
+  },
+  "Glaiveai2K": {
+   "schemas": 513,
+   "supported": 491,
+   "rate": 0.9571150097465887,
+   "top_unsupported": [
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     13
+    ],
+    [
+     "keyword not supported",
+     9
+    ]
+   ]
+  },
+  "Kubernetes": {
+   "schemas": 320,
+   "supported": 314,
+   "rate": 0.98125,
+   "top_unsupported": [
+    [
+     "recursive schema via #/definitions/https",
+     5
+    ],
+    [
+     "recursive schema via #/definitions/io_k8s_apiextensions-apis",
+     1
+    ]
+   ]
+  },
+  "Snowplow": {
+   "schemas": 121,
+   "supported": 113,
+   "rate": 0.9338842975206612,
+   "top_unsupported": [
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     5
+    ],
+    [
+     "keyword not supported",
+     3
+    ]
+   ]
+  },
+  "JsonSchemaStore": {
+   "schemas": 148,
+   "supported": 66,
+   "rate": 0.44594594594594594,
+   "top_unsupported": [
+    [
+     "keyword not supported",
+     51
+    ],
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     26
+    ],
+    [
+     "schema 'false' admits no value",
+     1
+    ],
+    [
+     "recursive schema via #/definitions/configuration",
+     1
+    ]
+   ]
+  },
+  "WashingtonPost": {
+   "schemas": 38,
+   "supported": 27,
+   "rate": 0.7105263157894737,
+   "top_unsupported": [
+    [
+     "keyword not supported",
+     10
+    ],
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     1
+    ]
+   ]
+  },
+  "Github_hard": {
+   "schemas": 368,
+   "supported": 238,
+   "rate": 0.6467391304347826,
+   "top_unsupported": [
+    [
+     "keyword not supported",
+     86
+    ],
+    [
+     "ambiguous anyOf/oneOf alternatives",
+     29
+    ],
+    [
+     "recursive schema via #",
+     2
+    ],
+    [
+     "recursive schema via #/definitions/MyGame_Example_Monster",
+     2
+    ]
+   ]
+  }
+ },
+ "paraloq_stats": {
+  "rows": 484,
+  "supported": 478,
+  "short_and_supported": 127
+ }
+}

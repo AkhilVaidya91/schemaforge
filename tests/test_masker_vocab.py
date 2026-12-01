@@ -93,6 +93,9 @@ def test_token_healing_drops_extendable_tail(tokenizer, vocab):
     state = F.advance(((F.VALUE, root),), healed)
     merged = tokenizer.encode('":["', add_special_tokens=False)
     assert len(merged) == 1 and Masker(vocab).token_ok(state, merged[0])
+    # a bare opening quote between list items is not healed (the model could read '"]' as a new item)
+    covered, ids = encode_forced(tokenizer, vocab, b'"')
+    assert heal(vocab, covered, ids) == (covered, ids)
 
 
 def test_sparse_head_matches_dense():

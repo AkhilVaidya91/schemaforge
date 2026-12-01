@@ -10,6 +10,9 @@
    the model when a longer vocabulary token starts with it. Forced `{"skills":[` tokenizes as
    `{"` `skills` `":[`, but Qwen writes a list of strings as `":["`, and after a bare `":[` its
    likeliest next token is `]`. Healing feeds `{"` `skills` and lets the masked decoder pick `":["`.
+   Healing applies only when the forced text ends by opening a list or object. Re-opening a bare
+   `"` between list items would let the model emit `"]` (meant as "close the list"), which there
+   starts a new string item `"]"`.
 2. Otherwise, look up the allowed set in the mask cache, or compute it if the state is a small
    structural one.
 3. If at most `sparse_max` tokens are allowed, score only those rows (`W[allowed] @ h`) instead of

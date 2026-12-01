@@ -40,8 +40,13 @@ def heal(vocab, covered: bytes, ids: list[int]) -> tuple[bytes, list[int]]:
     The forced text is tokenized on its own, so its last token may be one the model would never
     produce at that point (Qwen writes ' ["' as one token; a bare ' [' is usually followed by ']').
     Handing that token back to the masked decoder lets the model pick the merged form.
+
+    Only a token that ends by opening a list or object is healed. Re-opening a bare string quote
+    lets the model read ``"]`` (meant as "close the list") as a new string starting with ``]``.
     """
-    if ids and extendable(vocab, vocab.token_bytes[ids[-1]]):
-        last = vocab.token_bytes[ids[-1]]
+    if not ids:
+        return covered, ids
+    last = vocab.token_bytes[ids[-1]]
+    if last.rstrip().endswith((b"[", b"{")) and extendable(vocab, last):
         return covered[: len(covered) - len(last)], ids[:-1]
     return covered, ids
