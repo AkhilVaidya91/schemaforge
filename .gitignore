@@ -8,3 +8,4 @@ dist/
 results/raw/pc-smoke/
 results/*.log
 docs/_build/
+.claude/
