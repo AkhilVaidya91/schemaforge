@@ -1,0 +1,19 @@
+{
+  "title": "Senior Backend Engineer",
+  "company": "Verdant Ledger Ltd",
+  "location": "London, United Kingdom",
+  "employment_type": "contract",
+  "remote": true,
+  "salary_min": 550,
+  "salary_max": 650,
+  "apply_url": "https://jobs.verdantledger.co.uk/backend-contract",
+  "contact_email": "hiring@verdantledger.co.uk",
+  "posted_date": "2024-05-02",
+  "skills": [
+    "Go",
+    "Java",
+    "Kafka",
+    "PostgreSQL"
+  ],
+  "years_experience": 5
+}

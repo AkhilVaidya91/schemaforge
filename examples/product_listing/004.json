@@ -1,0 +1,15 @@
+{
+  "product_name": "Volt X2 Wireless Earbuds",
+  "brand": "Sonance",
+  "sku": "SN-VX2-BLK",
+  "price": 129.0,
+  "currency": "USD",
+  "in_stock": true,
+  "stock_count": 45,
+  "category": "electronics",
+  "colors": [
+    "black"
+  ],
+  "release_date": "2024-02-20",
+  "product_url": "https://shop.sonance.example/volt-x2"
+}

@@ -1,0 +1,12 @@
+Field: {{ card.path }}
+Task: {{ card.instruction }}.
+{% if card.type_hint %}Format: {{ card.type_hint }}.
+{% endif %}{% if card.enum_notes %}Allowed values:
+{% for v, note in card.enum_notes.items() %}  - {{ v }}{% if note %}: {{ note }}{% endif %}
+{% endfor %}{% endif %}{% if item_fields %}Each item is an object with:
+{% for f in item_fields %}  - {{ f }}
+{% endfor %}{% endif %}{% if examples %}Examples:
+{% for ex in examples %}  {{ ex.source | tojson }} -> {{ ex.value | tojson }}
+{% endfor %}{% endif %}{% if card.null_policy %}{{ card.null_policy }}
+{% endif %}Answer with the JSON value only.
+Value:

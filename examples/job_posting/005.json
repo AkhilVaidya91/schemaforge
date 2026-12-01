@@ -1,0 +1,16 @@
+{
+  "title": "Registered Nurse, Pediatric Ward",
+  "company": "St. Agnes Children's Hospital",
+  "location": "Columbus, Ohio",
+  "employment_type": "full-time",
+  "remote": false,
+  "salary_min": 78000,
+  "salary_max": 96000,
+  "contact_email": "nursing.jobs@stagneskids.org",
+  "posted_date": "2024-06-17",
+  "skills": [
+    "BLS",
+    "PALS"
+  ],
+  "years_experience": 3
+}

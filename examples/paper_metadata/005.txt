@@ -1,0 +1,6 @@
+Learning to Compress Prompts for Small Language Models
+Jia Li, Tomás García, Fatima Zahra
+NeurIPS 2024 Workshop on Efficient Natural Language and Speech Processing
+arXiv: https://arxiv.org/abs/2410.05521
+Open access. 9 pages including references.
+Keywords: prompt compression, small language models, efficiency

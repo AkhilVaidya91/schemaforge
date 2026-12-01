@@ -1,0 +1,9 @@
+Product: Volt X2 Wireless Earbuds
+Brand: Sonance
+Model/SKU: SN-VX2-BLK
+List price $129.00
+Colour: black
+Category: Electronics
+Availability: In stock (45 units)
+Release date: Feb 20, 2024
+Product page: https://shop.sonance.example/volt-x2

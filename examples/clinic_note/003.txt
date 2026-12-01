@@ -1,0 +1,9 @@
+New patient intake, Maple Grove Medical Centre
+Name: Grace Liu   Date of birth: 1965-11-30   Tel: (604) 555-0177
+Date/time: 2024-01-08 14:00
+Seen by: Dr. Peter Novak
+Reason for visit: annual check-up and knee pain
+Temperature 36.6°C; heart rate 72.
+Never smoked.
+No medications prescribed today.
+Follow-up in 90 days.

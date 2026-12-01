@@ -1,0 +1,12 @@
+Rechnung / Invoice No. 7781-B
+From: Kessler Druckerei GmbH, Hamburg
+Issued 03.02.2024, payment due by 04.03.2024 (dates are DD.MM.YYYY).
+Customer: Jonas Weber
+
+1 x Business cards, 500 pcs: 79,00 €
+2 x Flyer A5, 1000 pcs: 120,00 € each
+
+Net amount: 319,00 €
+VAT 19%: 60,61 €
+Amount due: 379,61 €
+Please transfer the amount to the account below. Not yet paid.

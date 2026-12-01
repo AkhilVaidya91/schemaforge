@@ -1,0 +1,58 @@
+# Built-in type cards: plain JSON types and generic shapes.
+string:
+  hint: "the exact text as written in the document"
+  instruction: "Copy the {label} exactly as it appears in the document"
+  schema: {type: string}
+  examples:
+    - {source: "Shipped by Northwind Traders Ltd.", value: "Northwind Traders Ltd."}
+    - {source: "Project codename: Bluefin", value: "Bluefin"}
+    - {source: "Department of Marine Biology", value: "Department of Marine Biology"}
+number:
+  hint: "a plain number, '.' as decimal point, no units"
+  instruction: "The {label} as a number"
+  schema: {type: number}
+  examples:
+    - {source: "weighs 2.75 kg", value: 2.75}
+    - {source: "about 1,200 visitors", value: 1200}
+    - {source: "a reading of -4.5", value: -4.5}
+integer:
+  hint: "a whole number, digits only"
+  instruction: "The {label} as a whole number"
+  schema: {type: integer}
+  examples:
+    - {source: "founded in 1998", value: 1998}
+    - {source: "room 42", value: 42}
+    - {source: "level 7 of 10", value: 7}
+integer-count:
+  hint: "a whole number; convert words to digits"
+  instruction: "How many: the {label}"
+  schema: {type: integer, minimum: 0}
+  examples:
+    - {source: "a dozen eggs", value: 12}
+    - {source: "three bedrooms", value: 3}
+    - {source: "Qty: 15", value: 15}
+    - {source: "two weeks", value: 2}
+boolean:
+  hint: "true or false; yes/included/available -> true, no/not/none -> false"
+  instruction: "Whether the {label} holds (true/false)"
+  schema: {type: boolean}
+  examples:
+    - {source: "Parking: yes", value: true}
+    - {source: "This item is not refundable", value: false}
+    - {source: "Breakfast included", value: true}
+    - {source: "No pets allowed", value: false}
+enum:
+  hint: "exactly one of the allowed values"
+  instruction: "Which allowed value best describes the {label}"
+  schema: {type: string}
+  examples:
+    - {source: "Status: shipped yesterday", value: "shipped"}
+    - {source: "priority is HIGH", value: "high"}
+string-list:
+  hint: "a JSON list of short strings, one per item, copied from the document"
+  instruction: "List every {label} mentioned"
+  schema: {type: array, items: {type: string}}
+  examples:
+    - {source: "Toppings: olives, basil and feta", value: ["olives", "basil", "feta"]}
+    - {source: "Languages: French; German", value: ["French", "German"]}
+    - {source: "Tags: none", value: []}

@@ -1,0 +1,14 @@
+{
+  "patient_name": "Grace Liu",
+  "date_of_birth": "1965-11-30",
+  "visit_datetime": "2024-01-08T14:00:00",
+  "clinician": "Peter Novak",
+  "patient_phone": "(604) 555-0177",
+  "chief_complaint": "annual check-up and knee pain",
+  "temperature_c": 36.6,
+  "heart_rate_bpm": 72,
+  "smoker": false,
+  "visit_type": "new",
+  "medications": [],
+  "follow_up_in_days": 90
+}

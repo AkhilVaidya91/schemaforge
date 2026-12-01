@@ -1,0 +1,18 @@
+{
+  "title": "Junior Data Analyst",
+  "company": "Northwind Health",
+  "location": "Boston, MA",
+  "employment_type": "full-time",
+  "remote": false,
+  "salary_min": 62000,
+  "salary_max": 74000,
+  "apply_url": "https://careers.northwindhealth.org/jobs/4471",
+  "contact_email": "talent@northwindhealth.org",
+  "posted_date": "2024-03-04",
+  "skills": [
+    "SQL",
+    "Python",
+    "Tableau"
+  ],
+  "years_experience": 1
+}

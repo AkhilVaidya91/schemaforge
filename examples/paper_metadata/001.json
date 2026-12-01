@@ -1,0 +1,19 @@
+{
+  "title": "Sparse Mixture Routing for Low-Power Speech Recognition",
+  "authors": [
+    "Elena Petrova",
+    "Marcus Chen",
+    "Aiko Tanaka"
+  ],
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "doi": "10.21437/Interspeech.2023-1184",
+  "keywords": [
+    "speech recognition",
+    "mixture of experts",
+    "edge devices"
+  ],
+  "num_pages": 4,
+  "open_access": true,
+  "corresponding_email": "elena.petrova@tu-example.de"
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paper metadata",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the paper"
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "x-type": "person-name"
+      },
+      "minItems": 1,
+      "description": "Full names of all authors, in order"
+    },
+    "venue": {
+      "type": "string",
+      "description": "Conference or journal where it was published"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2100
+    },
+    "doi": {
+      "type": "string",
+      "x-type": "id-code"
+    },
+    "arxiv_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "num_pages": {
+      "type": "integer"
+    },
+    "open_access": {
+      "type": "boolean"
+    },
+    "corresponding_email": {
+      "type": "string",
+      "format": "email"
+    }
+  },
+  "required": [
+    "title",
+    "authors",
+    "year"
+  ]
+}

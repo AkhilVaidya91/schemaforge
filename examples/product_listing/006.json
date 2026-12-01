@@ -1,0 +1,14 @@
+{
+  "product_name": "Cast Iron Dutch Oven, 5.5 Quart",
+  "brand": "Hearthstone Kitchen",
+  "sku": "HK-DO-55-RED",
+  "price": 74.5,
+  "currency": "EUR",
+  "in_stock": false,
+  "category": "home",
+  "colors": [
+    "cherry red"
+  ],
+  "release_date": "2022-05-12",
+  "product_url": "https://hearthstone-kitchen.example/dutch-oven-55"
+}

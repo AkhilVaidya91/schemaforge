@@ -1,0 +1,10 @@
+Riverside Family Clinic, 450 Oak Avenue, Springfield, IL 62704
+Visit: 2024-03-11 09:40
+Patient: Thomas Avery (DOB 14 Aug 1979), phone 217-555-0136
+Clinician: Dr. Hannah Brooks
+Type: follow-up visit
+Chief complaint: persistent dry cough
+Vitals: temp 37.8 °C, HR 88 bpm
+Social: non-smoker
+Plan: Benzonatate 100 mg three times daily; Albuterol inhaler 2 puffs as needed.
+Return in 14 days.

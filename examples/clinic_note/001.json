@@ -1,0 +1,26 @@
+{
+  "patient_name": "Thomas Avery",
+  "date_of_birth": "1979-08-14",
+  "visit_datetime": "2024-03-11T09:40:00",
+  "clinician": "Hannah Brooks",
+  "clinic_address": "450 Oak Avenue, Springfield, IL 62704",
+  "patient_phone": "217-555-0136",
+  "chief_complaint": "persistent dry cough",
+  "temperature_c": 37.8,
+  "heart_rate_bpm": 88,
+  "smoker": false,
+  "visit_type": "follow-up",
+  "medications": [
+    {
+      "name": "Benzonatate",
+      "dose": "100 mg",
+      "frequency": "three times daily"
+    },
+    {
+      "name": "Albuterol inhaler",
+      "dose": "2 puffs",
+      "frequency": "as needed"
+    }
+  ],
+  "follow_up_in_days": 14
+}

@@ -1,0 +1,17 @@
+date:
+  hint: "ISO 8601 date YYYY-MM-DD"
+  instruction: "The {label} as an ISO date"
+  schema: {type: string, pattern: '^\d{4}-\d{2}-\d{2}$'}
+  examples:
+    - {source: "March 3rd, 2019", value: "2019-03-03"}
+    - {source: "07/11/2021 (US format)", value: "2021-07-11"}
+    - {source: "on 9 Jan 2017", value: "2017-01-09"}
+    - {source: "2015-12-30", value: "2015-12-30"}
+date-time:
+  hint: "ISO 8601 date and time YYYY-MM-DDTHH:MM:SS"
+  instruction: "The {label} as an ISO date-time"
+  schema: {type: string, pattern: '^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?'}
+  examples:
+    - {source: "June 5, 2018 at 4:30 PM", value: "2018-06-05T16:30:00"}
+    - {source: "2016-02-01 09:15", value: "2016-02-01T09:15:00"}
+    - {source: "11 Oct 2020, 08:00", value: "2020-10-11T08:00:00"}

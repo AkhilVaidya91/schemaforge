@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Invoice",
+  "type": "object",
+  "properties": {
+    "invoice_number": {
+      "type": "string"
+    },
+    "issue_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "vendor_name": {
+      "type": "string",
+      "description": "Name of the company that issued the invoice"
+    },
+    "vendor_email": {
+      "type": "string",
+      "format": "email"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "USD",
+        "EUR",
+        "GBP",
+        "INR"
+      ],
+      "x-enum-notes": {
+        "USD": "US dollars ($)",
+        "EUR": "euros (€)",
+        "GBP": "British pounds (£)",
+        "INR": "Indian rupees (₹)"
+      }
+    },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/line_item"
+      }
+    },
+    "subtotal": {
+      "type": "number"
+    },
+    "tax_rate": {
+      "type": "number"
+    },
+    "total": {
+      "type": "number"
+    },
+    "paid": {
+      "type": "boolean",
+      "description": "Whether the invoice has already been paid"
+    }
+  },
+  "required": [
+    "invoice_number",
+    "issue_date",
+    "vendor_name",
+    "currency",
+    "total"
+  ],
+  "$defs": {
+    "line_item": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string",
+          "description": "What was sold"
+        },
+        "quantity": {
+          "type": "integer"
+        },
+        "unit_price": {
+          "type": "number",
+          "x-type": "money"
+        }
+      },
+      "required": [
+        "description",
+        "quantity",
+        "unit_price"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Summer Internship: Machine Learning Engineering Intern
+Company: Lattice Robotics
+Location: Remote
+Duration: 12 weeks, starting June 2024. This is a paid, fully remote internship.
+We're looking for students comfortable with PyTorch, C++ and ROS. No prior industry experience required (0 years).
+Posted: 2024-01-22. Questions? recruiting@latticerobotics.ai

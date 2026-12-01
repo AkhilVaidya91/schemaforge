@@ -1,0 +1,8 @@
+id-code:
+  hint: "an identifier copied character for character (letters, digits, dashes)"
+  instruction: "The {label}, copied exactly"
+  schema: {type: string, minLength: 1}
+  examples:
+    - {source: "Order no. ORD-55821-B", value: "ORD-55821-B"}
+    - {source: "SKU: KT-0093", value: "KT-0093"}
+    - {source: "doi:10.4242/abc.2020.117", value: "10.4242/abc.2020.117"}

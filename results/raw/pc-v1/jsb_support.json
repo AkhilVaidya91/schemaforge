@@ -1,0 +1,150 @@
+{
+ "Github_easy": {
+  "schemas": 577,
+  "supported": 551,
+  "rate": 0.9549393414211439,
+  "top_unsupported": [
+   [
+    "keyword not supported",
+    14
+   ],
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    11
+   ],
+   [
+    "recursive schema via #/definitions/result",
+    1
+   ]
+  ]
+ },
+ "Github_medium": {
+  "schemas": 586,
+  "supported": 492,
+  "rate": 0.8395904436860068,
+  "top_unsupported": [
+   [
+    "keyword not supported",
+    52
+   ],
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    34
+   ],
+   [
+    "recursive schema via #/definitions/component",
+    1
+   ],
+   [
+    "recursive schema via #/definitions/outputItem",
+    1
+   ]
+  ]
+ },
+ "Glaiveai2K": {
+  "schemas": 513,
+  "supported": 491,
+  "rate": 0.9571150097465887,
+  "top_unsupported": [
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    13
+   ],
+   [
+    "keyword not supported",
+    9
+   ]
+  ]
+ },
+ "Kubernetes": {
+  "schemas": 320,
+  "supported": 314,
+  "rate": 0.98125,
+  "top_unsupported": [
+   [
+    "recursive schema via #/definitions/https",
+    5
+   ],
+   [
+    "recursive schema via #/definitions/io_k8s_apiextensions-apis",
+    1
+   ]
+  ]
+ },
+ "Snowplow": {
+  "schemas": 121,
+  "supported": 113,
+  "rate": 0.9338842975206612,
+  "top_unsupported": [
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    5
+   ],
+   [
+    "keyword not supported",
+    3
+   ]
+  ]
+ },
+ "JsonSchemaStore": {
+  "schemas": 148,
+  "supported": 66,
+  "rate": 0.44594594594594594,
+  "top_unsupported": [
+   [
+    "keyword not supported",
+    51
+   ],
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    26
+   ],
+   [
+    "schema 'false' admits no value",
+    1
+   ],
+   [
+    "recursive schema via #/definitions/configuration",
+    1
+   ]
+  ]
+ },
+ "WashingtonPost": {
+  "schemas": 38,
+  "supported": 27,
+  "rate": 0.7105263157894737,
+  "top_unsupported": [
+   [
+    "keyword not supported",
+    10
+   ],
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    1
+   ]
+  ]
+ },
+ "Github_hard": {
+  "schemas": 368,
+  "supported": 238,
+  "rate": 0.6467391304347826,
+  "top_unsupported": [
+   [
+    "keyword not supported",
+    86
+   ],
+   [
+    "ambiguous anyOf/oneOf alternatives",
+    29
+   ],
+   [
+    "recursive schema via #",
+    2
+   ],
+   [
+    "recursive schema via #/definitions/MyGame_Example_Monster",
+    2
+   ]
+  ]
+ }
+}

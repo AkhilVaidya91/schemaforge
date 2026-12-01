@@ -1,0 +1,17 @@
+money:
+  hint: "number only: remove currency symbols and thousands separators, '.' as decimal point"
+  instruction: "The {label} as an amount of money"
+  schema: {type: number}
+  examples:
+    - {source: "Total due: $1,299.00", value: 1299.0}
+    - {source: "EUR 45,50", value: 45.5}
+    - {source: "costs £7", value: 7}
+    - {source: "₹12,400 per month", value: 12400}
+percentage:
+  hint: "a number from 0 to 100 without the % sign"
+  instruction: "The {label} as a percentage"
+  schema: {type: number, minimum: 0, maximum: 100}
+  examples:
+    - {source: "VAT 20%", value: 20}
+    - {source: "a 7.5 percent discount", value: 7.5}
+    - {source: "half off", value: 50}

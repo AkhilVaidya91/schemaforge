@@ -1,0 +1,7 @@
+arXiv:2402.11873v2 [cs.LG]
+Graph Neural Networks for Crop Yield Forecasting
+Authors: Samuel Okoye and Lina Haddad
+Published in the Journal of Agricultural Informatics, 2024
+Available at https://arxiv.org/abs/2402.11873
+Keywords: graph neural networks; remote sensing; agriculture
+The paper is 18 pages long. Contact: s.okoye@agri-ml.example

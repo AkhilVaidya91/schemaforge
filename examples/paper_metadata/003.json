@@ -1,0 +1,18 @@
+{
+  "title": "A Benchmark for Multilingual Table Question Answering",
+  "authors": [
+    "Rohan Mehta",
+    "Sofia Rossi",
+    "Kwame Asante"
+  ],
+  "venue": "ACL 2024",
+  "year": 2024,
+  "doi": "10.18653/v1/2024.acl-long.512",
+  "keywords": [
+    "table QA",
+    "multilingual NLP",
+    "benchmark"
+  ],
+  "num_pages": 12,
+  "open_access": false
+}

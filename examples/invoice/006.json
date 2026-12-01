@@ -1,0 +1,25 @@
+{
+  "invoice_number": "2024-118",
+  "issue_date": "2024-09-09",
+  "due_date": "2024-10-09",
+  "vendor_name": "Atelier Lumière SARL",
+  "vendor_email": "contact@atelier-lumiere.fr",
+  "customer_name": "Camille Laurent",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Photography session (half day)",
+      "quantity": 1,
+      "unit_price": 450.0
+    },
+    {
+      "description": "Edited high-resolution images",
+      "quantity": 25,
+      "unit_price": 12.0
+    }
+  ],
+  "subtotal": 750.0,
+  "tax_rate": 20,
+  "total": 900.0,
+  "paid": true
+}

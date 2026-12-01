@@ -1,0 +1,16 @@
+{
+  "title": "Coastal Erosion Mapping with Sentinel-2 Time Series",
+  "authors": [
+    "Oliver Grant"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "year": 2022,
+  "doi": "10.1016/j.rse.2022.113045",
+  "keywords": [
+    "coastal erosion",
+    "Sentinel-2",
+    "change detection"
+  ],
+  "open_access": true,
+  "corresponding_email": "o.grant@coastlab.example"
+}

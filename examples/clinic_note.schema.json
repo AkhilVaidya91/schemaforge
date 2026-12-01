@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clinic visit note",
+  "type": "object",
+  "properties": {
+    "patient_name": {
+      "type": "string"
+    },
+    "date_of_birth": {
+      "type": "string",
+      "format": "date"
+    },
+    "visit_datetime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "clinician": {
+      "type": "string"
+    },
+    "clinic_address": {
+      "type": "string"
+    },
+    "patient_phone": {
+      "type": "string"
+    },
+    "chief_complaint": {
+      "type": "string",
+      "description": "Main reason for the visit, in a few words"
+    },
+    "temperature_c": {
+      "type": "number",
+      "description": "Body temperature in degrees Celsius"
+    },
+    "heart_rate_bpm": {
+      "type": "integer",
+      "description": "Heart rate (pulse) in beats per minute"
+    },
+    "smoker": {
+      "type": "boolean",
+      "description": "Whether the patient currently smokes"
+    },
+    "visit_type": {
+      "enum": [
+        "new",
+        "follow-up",
+        "urgent"
+      ],
+      "x-enum-notes": {
+        "new": "first visit / intake",
+        "follow-up": "a return or review visit",
+        "urgent": "urgent or emergency visit"
+      }
+    },
+    "medications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Drug name"
+          },
+          "dose": {
+            "type": "string",
+            "description": "Amount per dose, e.g. 250 mg"
+          },
+          "frequency": {
+            "type": "string",
+            "description": "How often it is taken"
+          }
+        },
+        "required": [
+          "name",
+          "dose",
+          "frequency"
+        ]
+      },
+      "description": "Medications prescribed or continued at this visit"
+    },
+    "follow_up_in_days": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "patient_name",
+    "chief_complaint",
+    "visit_type"
+  ]
+}

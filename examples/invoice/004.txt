@@ -1,0 +1,12 @@
+TAX INVOICE
+Sharma Electronics, Pune | support@sharmaelectronics.in
+Invoice No: SE/23-24/1187   Date: 28/03/2024
+Buyer: Anil Kulkarni
+
+Item: LED monitor 24-inch, Qty 2, Rate ₹11,500
+Item: Wireless keyboard, Qty 2, Rate ₹1,250
+
+Taxable value: ₹25,500
+GST @ 18%: ₹4,590
+Grand total: ₹30,090
+Payment received via UPI. Thank you!

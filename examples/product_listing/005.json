@@ -1,0 +1,17 @@
+{
+  "product_name": "Men's Merino Wool Crew Sweater",
+  "brand": "Highland Knitwear",
+  "sku": "HK-MW-CRW-M",
+  "price": 89.0,
+  "discount_percent": 10,
+  "currency": "USD",
+  "in_stock": true,
+  "stock_count": 23,
+  "category": "apparel",
+  "colors": [
+    "navy",
+    "charcoal",
+    "oatmeal"
+  ],
+  "seller_phone": "(802) 555-0198"
+}

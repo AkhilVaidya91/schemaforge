@@ -1,0 +1,9 @@
+Quick Fix Plumbing LLC - Invoice 2291
+Invoice date: 2024-06-03
+Customer: Daniel O'Brien
+
+Labor: 2 hours at $95.00 per hour
+Replacement valve: 1 at $38.50
+
+Total: $228.50 (no tax charged, tax rate 0%)
+Email questions to office@quickfixplumbing.com

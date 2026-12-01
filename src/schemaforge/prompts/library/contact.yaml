@@ -1,0 +1,39 @@
+email:
+  hint: "an email address, copied exactly"
+  instruction: "The {label} (an email address)"
+  schema: {type: string, pattern: '^[^@\s]+@[^@\s]+\.[^@\s]+$'}
+  examples:
+    - {source: "write to h.okafor@lumen-labs.io", value: "h.okafor@lumen-labs.io"}
+    - {source: "Contact: sales@bayside.example", value: "sales@bayside.example"}
+    - {source: "mail me (pia.k@uni-ex.edu)", value: "pia.k@uni-ex.edu"}
+uri:
+  hint: "a full URL starting with http:// or https://"
+  instruction: "The {label} (a web address)"
+  schema: {type: string, pattern: '^https?://'}
+  examples:
+    - {source: "see https://docs.fernway.dev/start", value: "https://docs.fernway.dev/start"}
+    - {source: "visit www.kettle-co.example/shop", value: "https://www.kettle-co.example/shop"}
+    - {source: "Link: http://archive.example.org/x1", value: "http://archive.example.org/x1"}
+phone:
+  hint: "a phone number copied as written, digits and + - ( ) spaces only"
+  instruction: "The {label} (a phone number)"
+  schema: {type: string, pattern: '^[+0-9()\-. ]{6,}$'}
+  examples:
+    - {source: "Call us at (415) 555-0190", value: "(415) 555-0190"}
+    - {source: "Tel: +44 20 7946 0321", value: "+44 20 7946 0321"}
+    - {source: "mobile 612-555-0147", value: "612-555-0147"}
+person-name:
+  hint: "a person's full name, without titles like Dr. or Mr."
+  instruction: "The full name of the {label}"
+  schema: {type: string}
+  examples:
+    - {source: "Signed, Dr. Amara Nwosu", value: "Amara Nwosu"}
+    - {source: "Attn: Mr. Tobias Lindqvist", value: "Tobias Lindqvist"}
+    - {source: "prepared by J. Herrera", value: "J. Herrera"}
+address:
+  hint: "the postal address as one line: street, city, region, postcode"
+  instruction: "The {label} (a postal address)"
+  schema: {type: string}
+  examples:
+    - {source: "Ship to: 88 Elm Row\nLeeds LS2 7AB", value: "88 Elm Row, Leeds LS2 7AB"}
+    - {source: "located at 1200 Pine St, Suite 4, Denver, CO 80203", value: "1200 Pine St, Suite 4, Denver, CO 80203"}

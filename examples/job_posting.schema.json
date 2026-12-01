@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Job posting",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Job title"
+    },
+    "company": {
+      "type": "string",
+      "description": "Name of the hiring company"
+    },
+    "location": {
+      "type": "string",
+      "description": "City and state or country of the job"
+    },
+    "employment_type": {
+      "enum": [
+        "full-time",
+        "part-time",
+        "contract",
+        "internship"
+      ]
+    },
+    "remote": {
+      "type": "boolean"
+    },
+    "salary_min": {
+      "type": "number"
+    },
+    "salary_max": {
+      "type": "number"
+    },
+    "apply_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_email": {
+      "type": "string"
+    },
+    "posted_date": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Skills, tools or certifications the job asks for"
+    },
+    "years_experience": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "title",
+    "company",
+    "employment_type"
+  ]
+}

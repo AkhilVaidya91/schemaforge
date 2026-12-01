@@ -1,0 +1,22 @@
+{
+  "invoice_number": "2291",
+  "issue_date": "2024-06-03",
+  "vendor_name": "Quick Fix Plumbing LLC",
+  "vendor_email": "office@quickfixplumbing.com",
+  "customer_name": "Daniel O'Brien",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Labor",
+      "quantity": 2,
+      "unit_price": 95.0
+    },
+    {
+      "description": "Replacement valve",
+      "quantity": 1,
+      "unit_price": 38.5
+    }
+  ],
+  "tax_rate": 0,
+  "total": 228.5
+}

@@ -1,0 +1,8 @@
+Patient: Nadia Popescu | DOB: 21.07.2001 | Phone: +40 721 555 019
+Visit 2024-09-02 08:05, urgent appointment
+Clinician: Dr. Felix Moreau
+Complaint: high fever and sore throat
+T 39.2 °C, HR 110
+Non-smoker.
+Rx: Amoxicillin 875 mg twice daily; Ibuprofen 400 mg every 8 hours as needed
+Recheck in 3 days if no improvement.

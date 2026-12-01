@@ -1,0 +1,7 @@
+Senior Backend Engineer (Contract, 6 months)
+Company: Verdant Ledger Ltd, London, United Kingdom
+Fully remote within the UK. Rate: £550 to £650 per day.
+You have 5+ years building distributed systems in Go or Java, and experience with Kafka and PostgreSQL.
+Apply: https://jobs.verdantledger.co.uk/backend-contract
+Contact: hiring@verdantledger.co.uk
+Posted on 2 May 2024

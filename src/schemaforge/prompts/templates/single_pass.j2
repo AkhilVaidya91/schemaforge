@@ -1,0 +1,14 @@
+Extract the following fields and return one JSON object.
+
+JSON Schema:
+{{ schema_json }}
+
+Field guide:
+{% for line in guide %}- {{ line }}
+{% endfor %}
+{{ marker }}Document:
+"""
+{{ document }}
+"""
+
+Return the JSON object only.

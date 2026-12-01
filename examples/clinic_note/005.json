@@ -1,0 +1,25 @@
+{
+  "patient_name": "Nadia Popescu",
+  "date_of_birth": "2001-07-21",
+  "visit_datetime": "2024-09-02T08:05:00",
+  "clinician": "Felix Moreau",
+  "patient_phone": "+40 721 555 019",
+  "chief_complaint": "high fever and sore throat",
+  "temperature_c": 39.2,
+  "heart_rate_bpm": 110,
+  "smoker": false,
+  "visit_type": "urgent",
+  "medications": [
+    {
+      "name": "Amoxicillin",
+      "dose": "875 mg",
+      "frequency": "twice daily"
+    },
+    {
+      "name": "Ibuprofen",
+      "dose": "400 mg",
+      "frequency": "every 8 hours as needed"
+    }
+  ],
+  "follow_up_in_days": 3
+}

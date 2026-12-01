@@ -1,0 +1,15 @@
+{
+  "product_name": "Aurora Smart LED Desk Lamp",
+  "brand": "Lumio",
+  "sku": "LM-DL-220",
+  "price": 59.9,
+  "currency": "EUR",
+  "in_stock": false,
+  "category": "home",
+  "colors": [
+    "white",
+    "black",
+    "sand"
+  ],
+  "release_date": "2023-10-01"
+}

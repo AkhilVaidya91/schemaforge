@@ -1,0 +1,16 @@
+{
+  "title": "Part-Time Barista",
+  "company": "Bean & Bloom Café",
+  "location": "Portland, OR",
+  "employment_type": "part-time",
+  "remote": false,
+  "salary_min": 17,
+  "salary_max": 19,
+  "apply_url": "https://www.beanandbloom.com/jobs",
+  "posted_date": "2024-11-02",
+  "skills": [
+    "latte art",
+    "cash handling",
+    "customer service"
+  ]
+}

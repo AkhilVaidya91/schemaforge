@@ -1,0 +1,6 @@
+Coastal Erosion Mapping with Sentinel-2 Time Series
+by Oliver Grant
+Published in Remote Sensing of Environment (2022)
+DOI: 10.1016/j.rse.2022.113045
+Keywords: coastal erosion, Sentinel-2, change detection
+Email: o.grant@coastlab.example. The article is freely available (open access).

@@ -1,0 +1,12 @@
+sphinx>=7.3
+myst-parser>=3
+furo
+sphinxcontrib-mermaid>=0.9
+sphinx-copybutton
+# light runtime deps so autodoc can import the package (torch/transformers are mocked in conf.py)
+jsonschema
+jinja2
+pyyaml
+numpy
+fastapi
+typer

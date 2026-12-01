@@ -1,0 +1,18 @@
+{
+  "title": "Learning to Compress Prompts for Small Language Models",
+  "authors": [
+    "Jia Li",
+    "Tomás García",
+    "Fatima Zahra"
+  ],
+  "venue": "NeurIPS 2024 Workshop on Efficient Natural Language and Speech Processing",
+  "year": 2024,
+  "arxiv_url": "https://arxiv.org/abs/2410.05521",
+  "keywords": [
+    "prompt compression",
+    "small language models",
+    "efficiency"
+  ],
+  "num_pages": 9,
+  "open_access": true
+}

@@ -1,0 +1,25 @@
+{
+  "invoice_number": "INV-2024-0412",
+  "issue_date": "2024-04-12",
+  "due_date": "2024-05-12",
+  "vendor_name": "Brightline Office Supply Co.",
+  "vendor_email": "billing@brightline-supply.com",
+  "customer_name": "Maria Gonzalez",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic desk chair",
+      "quantity": 3,
+      "unit_price": 189.0
+    },
+    {
+      "description": "Whiteboard markers (pack)",
+      "quantity": 10,
+      "unit_price": 4.25
+    }
+  ],
+  "subtotal": 609.5,
+  "tax_rate": 8,
+  "total": 658.26,
+  "paid": true
+}

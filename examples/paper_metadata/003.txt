@@ -1,0 +1,7 @@
+Title: A Benchmark for Multilingual Table Question Answering
+Authors: Rohan Mehta (IIT Bombay), Sofia Rossi (University of Bologna), Kwame Asante (University of Ghana)
+Venue: ACL 2024, Bangkok, Thailand
+DOI 10.18653/v1/2024.acl-long.512
+Pages: 12
+Keywords: table QA, multilingual NLP, benchmark
+This article is not open access; a preprint is available on request.

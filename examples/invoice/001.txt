@@ -1,0 +1,14 @@
+INVOICE #INV-2024-0412
+Brightline Office Supply Co.
+billing@brightline-supply.com
+Date: April 12, 2024    Due: May 12, 2024
+Bill to: Maria Gonzalez
+
+Items:
+- 3 x Ergonomic desk chair @ $189.00
+- 10 x Whiteboard markers (pack) @ $4.25
+
+Subtotal: $609.50
+Sales tax (8%): $48.76
+Total: $658.26
+Status: Paid in full

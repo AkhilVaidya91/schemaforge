@@ -1,0 +1,24 @@
+{
+  "invoice_number": "7781-B",
+  "issue_date": "2024-02-03",
+  "due_date": "2024-03-04",
+  "vendor_name": "Kessler Druckerei GmbH",
+  "customer_name": "Jonas Weber",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": 1,
+      "unit_price": 79.0
+    },
+    {
+      "description": "Flyer A5, 1000 pcs",
+      "quantity": 2,
+      "unit_price": 120.0
+    }
+  ],
+  "subtotal": 319.0,
+  "tax_rate": 19,
+  "total": 379.61,
+  "paid": false
+}

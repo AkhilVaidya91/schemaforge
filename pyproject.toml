@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schemaforge"
+version = "0.1.0"
+description = "Prompt-guided, schema-constrained JSON extraction with Qwen3.5-0.8B on CPU"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "torch>=2.4",
+  "transformers>=5.8,<6",
+  "tokenizers",
+  "huggingface_hub",
+  "jsonschema>=4",
+  "jinja2>=3",
+  "pyyaml",
+  "fastapi",
+  "uvicorn",
+  "typer",
+  "psutil",
+  "numpy",
+]
+
+[project.optional-dependencies]
+bench = ["datasets", "matplotlib", "pyarrow"]
+dev = ["pytest", "hypothesis", "httpx", "build"]
+
+[project.scripts]
+schemaforge = "schemaforge.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+schemaforge = ["prompts/library/*.yaml", "prompts/templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["model: tests that load Qwen3.5-0.8B (slow)"]

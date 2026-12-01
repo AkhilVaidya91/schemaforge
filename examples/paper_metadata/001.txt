@@ -1,0 +1,9 @@
+Sparse Mixture Routing for Low-Power Speech Recognition
+Elena Petrova, Marcus Chen, Aiko Tanaka
+Venue: INTERSPEECH 2023
+DOI: 10.21437/Interspeech.2023-1184
+
+Abstract: We propose a sparse routing scheme that activates two of sixteen experts per frame, cutting energy use on edge devices by 41% at equal word error rate.
+Keywords: speech recognition, mixture of experts, edge devices
+Corresponding author: elena.petrova@tu-example.de
+4 pages. Open access under CC-BY 4.0.

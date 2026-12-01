@@ -1,0 +1,7 @@
+Junior Data Analyst at Northwind Health (Boston, MA)
+Posted March 4, 2024
+
+Northwind Health is hiring a full-time Junior Data Analyst to join our population-health team. You will build dashboards and clean claims data. This is an on-site role.
+Requirements: 1+ years of experience; SQL, Python, Tableau.
+Salary: $62,000 to $74,000 per year.
+Apply at https://careers.northwindhealth.org/jobs/4471 or email talent@northwindhealth.org.

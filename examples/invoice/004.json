@@ -1,0 +1,24 @@
+{
+  "invoice_number": "SE/23-24/1187",
+  "issue_date": "2024-03-28",
+  "vendor_name": "Sharma Electronics",
+  "vendor_email": "support@sharmaelectronics.in",
+  "customer_name": "Anil Kulkarni",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "LED monitor 24-inch",
+      "quantity": 2,
+      "unit_price": 11500
+    },
+    {
+      "description": "Wireless keyboard",
+      "quantity": 2,
+      "unit_price": 1250
+    }
+  ],
+  "subtotal": 25500,
+  "tax_rate": 18,
+  "total": 30090,
+  "paid": true
+}

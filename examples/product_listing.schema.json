@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Product listing",
+  "type": "object",
+  "properties": {
+    "product_name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number",
+      "description": "Current selling price"
+    },
+    "discount_percent": {
+      "type": "number"
+    },
+    "currency": {
+      "enum": [
+        "USD",
+        "EUR",
+        "GBP"
+      ]
+    },
+    "in_stock": {
+      "type": "boolean"
+    },
+    "stock_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "category": {
+      "enum": [
+        "electronics",
+        "home",
+        "outdoor",
+        "apparel",
+        "toys"
+      ]
+    },
+    "colors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "release_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "seller_phone": {
+      "type": "string"
+    },
+    "product_url": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "product_name",
+    "price",
+    "currency",
+    "category"
+  ]
+}
