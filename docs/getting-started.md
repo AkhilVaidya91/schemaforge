@@ -3,11 +3,17 @@
 ## Install
 
 ```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # install the CPU build first
 pip install schemaforge-0.1.0-py3-none-any.whl      # or: pip install -e ".[dev,bench]"
 schemaforge download                                 # Qwen3.5-0.8B into the Hugging Face cache
 ```
 
-Requirements: Python 3.10 or later, a CPU build of PyTorch, and `transformers>=5.8,<6`. The model
+With uv, `uv sync` / `uv pip install -e .` picks the CPU build automatically (configured in
+`pyproject.toml`).
+
+Requirements: Python 3.10 or later, a CPU build of PyTorch, and `transformers>=5.8,<6`. Install
+torch from the CPU index before the package: on Linux, a plain `pip install` takes torch from PyPI,
+whose wheels pull in about 3 GB of CUDA libraries (`nvidia-*`, `triton`) this project never uses. The model
 needs about 3.5 GB of RAM in fp32.
 
 ## Extract JSON from a document

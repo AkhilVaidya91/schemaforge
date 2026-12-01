@@ -19,6 +19,7 @@ The flagship workload is **document → JSON extraction**. Give it a document an
 back JSON that **always parses and always follows the schema's structure**.
 
 ```
+pip install torch --index-url https://download.pytorch.org/whl/cpu   # CPU build; PyPI's Linux torch drags in ~3 GB of CUDA
 pip install dist/schemaforge-0.1.0-py3-none-any.whl
 schemaforge download                                   # fetch Qwen3.5-0.8B
 schemaforge extract --schema examples/invoice.schema.json --doc examples/invoice/001.txt
