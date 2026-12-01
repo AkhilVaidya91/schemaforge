@@ -47,29 +47,37 @@ r.data, r.compliant, r.metrics                         # JSON, schema check, tim
 ## Architecture
 
 ```mermaid
-flowchart TD
-    IN["Request: document + JSON Schema"] --> PL["Prompt library<br/>card per field: instruction, type hint, k-shot examples"]
-    IN --> IR["Schema compiler<br/>JSON Schema → node graph"]
-    PL --> ST{"Strategy"}
-    ST -->|single| P1["Prefill system + schema + document<br/>(prefix cache)"]
-    ST -->|fieldwise| P2["Prefill document once → snapshot S_doc<br/>restore S_doc for each field"]
-    P1 --> LOOP
-    P2 --> LOOP
-    IR --> FSM["Byte-level JSON state machine"]
-    subgraph LOOP["Decode loop (engine.py)"]
+flowchart LR
+    IN["Document +<br/>JSON Schema"] --> P["Prompt library<br/>+ strategy"]
+    IN --> FSM["Schema → JSON<br/>state machine"]
+    P --> LOOP
+    subgraph LOOP["Decode loop"]
         direction TB
-        H["Qwen3.5-0.8B body → hidden state"] --> M["Masker: allowed tokens<br/>(class masks, trie walk, mask cache)"]
-        M --> O["Output layer<br/>sparse W[allowed]·h or dense + argmax-first"]
-        O --> T["Greedy token"]
-        T --> J{"Forced text?"}
-        J -->|yes| JF["Jump-forward: one forward pass"]
-        J -->|no| H
-        JF --> H
+        H["Qwen3.5-0.8B"] --> M["Mask allowed tokens"]
+        M --> T["Pick token /<br/>jump-forward"]
+        T --> H
     end
     FSM <--> M
-    LOOP --> AS["Assemble fields → JSON"]
-    AS --> V["Validate: jsonschema + grounding"]
-    V --> OUT["Response: JSON + metrics"]
+    LOOP --> OUT["Validated JSON<br/>+ metrics"]
+```
+
+### Field-wise strategy
+
+The document is prefilled once and its cache is snapshotted; every field restarts from that
+snapshot with its own prompt card and a decoder constrained to that field's sub-schema.
+
+```mermaid
+sequenceDiagram
+    participant S as Strategy
+    participant E as Engine
+    S->>E: prefill system + document
+    E-->>S: snapshot S_doc
+    loop every leaf field, in declared order
+        S->>E: restore a copy of S_doc
+        S->>E: prefill the field card (instruction, hint, k examples)
+        E-->>S: constrained value (sub-schema state machine)
+    end
+    S->>S: assemble JSON, validate
 ```
 
 ### Supported schema subset
