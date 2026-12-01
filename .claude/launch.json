@@ -1,7 +1,0 @@
-{
-  "version": "0.0.1",
-  "configurations": [
-    {"name": "docs", "runtimeExecutable": "C:/Users/Lenovo/miniconda3/python.exe",
-     "runtimeArgs": ["-m", "http.server", "8765", "--directory", "docs/_build/html"], "port": 8765}
-  ]
-}
