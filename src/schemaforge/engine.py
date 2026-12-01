@@ -1,9 +1,9 @@
 """Our own CPU generation loop on top of transformers, with explicit cache control.
 
-prefill:  model.model(input_ids, cache=...) -> hidden states; the output layer runs here.
-decode:   masker -> allowed set -> sparse or dense scores -> greedy token -> advance FSM.
-jump-forward: forced bytes are tokenized and fed in a single forward pass; with token healing the
-              last forced token is left to the model when a longer token could start there.
+* prefill: ``model.model(input_ids, cache=...)`` -> hidden states; the output layer runs here.
+* decode: masker -> allowed set -> sparse or dense scores -> greedy token -> advance FSM.
+* jump-forward: forced bytes are tokenized and fed in a single forward pass. With token healing,
+  the last forced token is left to the model when a longer token could start there.
 """
 from __future__ import annotations
 

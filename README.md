@@ -2,6 +2,8 @@
 
 **A CPU inference engine for structured output generation.**
 
+[![docs](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml/badge.svg)](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml)
+
 Schemaforge serves a small language model (Qwen3.5-0.8B) so that every response is valid JSON
 that follows a given JSON Schema. The guarantee comes from how tokens are decoded, not from
 prompting or retries. It ships its own generation loop on top of PyTorch and `transformers`, a
