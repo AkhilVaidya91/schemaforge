@@ -2,7 +2,12 @@
 
 **A CPU inference engine for structured output generation.**
 
-[![docs](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml/badge.svg)](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml)
+[![docs](https://img.shields.io/website?url=https%3A%2F%2Fakhilvaidya91.github.io%2Fschemaforge%2F&label=docs&up_message=online&down_message=offline)](https://akhilvaidya91.github.io/schemaforge/)
+[![docs build](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml/badge.svg?branch=main&event=push)](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/docs.yml)
+[![build](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/build.yml/badge.svg)](https://github.com/AkhilVaidya91/schemaforge/actions/workflows/build.yml)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
+[![license](https://img.shields.io/badge/license-Apache--2.0-green)](pyproject.toml)
+[![model](https://img.shields.io/badge/model-Qwen3.5--0.8B-orange)](https://huggingface.co/Qwen/Qwen3.5-0.8B)
 
 Schemaforge serves a small language model (Qwen3.5-0.8B) so that every response is valid JSON
 that follows a given JSON Schema. The guarantee comes from how tokens are decoded, not from
